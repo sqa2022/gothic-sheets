@@ -5,6 +5,8 @@ Qi-An Sun · Vienna architectural drawings · December 2026 · German and Englis
 
 Drei Wiener Baurisse zeigen fast dasselbe Gewölbe. Am rechten Ende des gezeichneten Feldes ist eine Raute einmal so groß wie die übrigen, einmal um ein Viertel kleiner und einmal gar nicht als geschlossene Linie zu sehen. Wie lässt sich diese Beobachtung am Blatt überprüfen?
 
+For a first reading without the labels, [measure twelve details](https://sqa2022.github.io/gothic-sheets/#measure) before opening the essay. The exercise shuffles the details, withholds their identities and displays no reference marks. Click left, top, right and bottom or record an open or uncertain contour. After the twelfth detail, export the observations with source pixel coordinates, order and calculated diameters. Work stays in the browser tab. The exercise uses the same four corners for rectification as the study, so the new observations concern the internal marks.
+
 Start with [the three plans](https://sqa2022.github.io/gothic-sheets/#essay), [overlay two drawings](https://sqa2022.github.io/gothic-sheets/#view/HZ-16915r/HZ-16906r), [turn a sheet over](https://sqa2022.github.io/gothic-sheets/#view/HZ-16984r) or [browse the catalogue](https://sqa2022.github.io/gothic-sheets/#catalog). The EN switch changes the interface and essay. Source inscriptions, catalogue titles and archival descriptions retain their original language.
 
 ## A question for the drawing room
