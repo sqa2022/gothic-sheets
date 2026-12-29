@@ -1,0 +1,24 @@
+{
+ "fields": {
+  "Titel": "Schema einer Bogenaustragung (unvollendet)",
+  "Datierung": "Entwurf: um 1515",
+  "Material / Technik": "Rötel",
+  "Trägermaterial": "Papier",
+  "Maße": "Objektmaß: 282 x 381 mm",
+  "Inventarnummer": "HZ-16949v",
+  "Gattung": "Handzeichnung",
+  "Sammlungsbereich": "Kupferstichkabinett",
+  "Wasserzeichen": "nicht vorhanden",
+  "Provenienz": "Legat Franz Jäger, 1839"
+ },
+ "captions": [
+  "CC BY 4.0"
+ ],
+ "media": [
+  "https://collection.kunstsammlungenakademie.at.zetcom.net/multimedia/4/multimedia-119384.large.jpg"
+ ],
+ "related": [],
+ "source": "https://collection.kunstsammlungenakademie.at.zetcom.net/de/collection/item/16915/",
+ "fetched": "2026-12-29T04:27:24.751082+00:00",
+ "html_sha256": "0dfcff9d1d24a083697c50f0fd3a98d9316415817099cd79e7be1a361ee7a766"
+}

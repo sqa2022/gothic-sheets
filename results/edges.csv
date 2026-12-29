@@ -1,0 +1,1345 @@
+﻿source,kind,target,reason
+HZ-10931,place,place/Mainz,Mainz
+HZ-10931,building,"building/Mainz, Dom","Mainz, Dom"
+HZ-10931,artist,artist/Madern Gerthener,Madern Gerthener
+HZ-10931,period,period/1410–1419,1410–1419
+HZ-10931,motif,motif/Waage,Waage
+HZ-16816,period,period/1500–1509,1500–1509
+HZ-16816,motif,motif/Krone,Krone
+HZ-16817r,other_face,HZ-16817v,HZ-16817
+HZ-16817r,place,place/Prag,Prag
+HZ-16817r,building,"building/Prag, Veitsdom","Prag, Veitsdom"
+HZ-16817r,artist,artist/Zugeschrieben an: Peter Parler,Zugeschrieben an: Peter Parler
+HZ-16817r,period,period/1360–1369,1360–1369
+HZ-16817v,place,place/Prag,Prag
+HZ-16817v,building,"building/Prag, Veitsdom","Prag, Veitsdom"
+HZ-16817v,artist,artist/Zugeschrieben an: Peter Parler,Zugeschrieben an: Peter Parler
+HZ-16817v,period,period/1360–1369,1360–1369
+HZ-16818r,other_face,HZ-16818v,HZ-16818
+HZ-16818r,place,place/Gaming,Gaming
+HZ-16818r,building,"building/Gaming, Kartause","Gaming, Kartause"
+HZ-16818r,artist,artist/Laurenz Spenning,Laurenz Spenning
+HZ-16818r,period,period/1450–1459,1450–1459
+HZ-16818r,motif,motif/Dreiberg,Dreiberg
+HZ-16818r,meder,meder/3,3
+HZ-16818v,motif,motif/Dreiberg,Dreiberg
+HZ-16818v,meder,meder/3,3
+HZ-16819r,other_face,HZ-16819v,HZ-16819
+HZ-16819v,artist,artist/Kopie nach:  Unbekannt,Kopie nach:  Unbekannt
+HZ-16819v,period,period/1400–1409,1400–1409
+HZ-16820r,other_face,HZ-16820v,HZ-16820
+HZ-16820r,place,place/Wien,Wien
+HZ-16820r,building,"building/Wien, Stephansdom","Wien, Stephansdom"
+HZ-16820r,artist,artist/Zugeschrieben an:  Wiener Dombauhütte,Zugeschrieben an:  Wiener Dombauhütte
+HZ-16820r,period,period/1510–1519,1510–1519
+HZ-16820r,motif,motif/Anker,Anker
+HZ-16820r,meder,meder/54,54
+HZ-16820v,place,place/Prag,Prag
+HZ-16820v,building,"building/Prag, Veitsdom","Prag, Veitsdom"
+HZ-16820v,artist,artist/Wiener Dombauhütte,Wiener Dombauhütte
+HZ-16820v,period,period/1510–1519,1510–1519
+HZ-16820v,motif,motif/Anker,Anker
+HZ-16820v,meder,meder/54,54
+HZ-16821r,other_face,HZ-16821v,HZ-16821
+HZ-16821r,place,place/Prag,Prag
+HZ-16821r,building,"building/Prag, Veitsdom","Prag, Veitsdom"
+HZ-16821r,artist,artist/Peter Parler,Peter Parler
+HZ-16821r,period,period/1360–1369,1360–1369
+HZ-16821v,place,place/Freiburg,Freiburg
+HZ-16821v,building,"building/Freiburg, Münster","Freiburg, Münster"
+HZ-16821v,artist,artist/Zugeschrieben an: Gregor Hauser,Zugeschrieben an: Gregor Hauser
+HZ-16822r,other_face,HZ-16822v,HZ-16822
+HZ-16823r,other_face,HZ-16823v,HZ-16823
+HZ-16823r,artist,artist/Zugeschrieben an:  Wiener Dombauhütte,Zugeschrieben an:  Wiener Dombauhütte
+HZ-16823v,place,place/Wien,Wien
+HZ-16823v,building,"building/Wien, Stephansdom","Wien, Stephansdom"
+HZ-16823v,artist,artist/Wiener Dombauhütte,Wiener Dombauhütte
+HZ-16824r,catalogue_link,HZ-16958,https://collection.kunstsammlungenakademie.at.zetcom.net/de/collection/item/17603/
+HZ-16824r,other_face,HZ-16824v,HZ-16824
+HZ-16825,place,place/Wien,Wien
+HZ-16825,building,"building/Wien, Stephansdom","Wien, Stephansdom"
+HZ-16825,artist,artist/Laurenz Spenning,Laurenz Spenning
+HZ-16825,period,period/1460–1469,1460–1469
+HZ-16826r,other_face,HZ-16826v,HZ-16826
+HZ-16826r,place,place/Wien,Wien
+HZ-16826r,building,"building/Wien, Stephansdom","Wien, Stephansdom"
+HZ-16826r,artist,artist/Zugeschrieben an: Laurenz Spenning,Zugeschrieben an: Laurenz Spenning
+HZ-16826r,period,period/1460–1469,1460–1469
+HZ-16826v,artist,artist/Zugeschrieben an: Laurenz Spenning,Zugeschrieben an: Laurenz Spenning
+HZ-16827r,other_face,HZ-16827v,HZ-16827
+HZ-16827r,artist,artist/Zugeschrieben an: Laurenz Spenning,Zugeschrieben an: Laurenz Spenning
+HZ-16827r,period,period/1460–1469,1460–1469
+HZ-16827v,artist,artist/Zugeschrieben an: Laurenz Spenning,Zugeschrieben an: Laurenz Spenning
+HZ-16827v,period,period/1470–1479,1470–1479
+HZ-16828,period,period/1460–1469,1460–1469
+HZ-16829,place,place/Esslingen,Esslingen
+HZ-16829,building,"building/Esslingen, Spitalskapelle","Esslingen, Spitalskapelle"
+HZ-16829,artist,artist/Hans Böblinger,Hans Böblinger
+HZ-16829,period,period/1500–1509,1500–1509
+HZ-16830,period,period/1510–1519,1510–1519
+HZ-16830,motif,motif/Anker,Anker
+HZ-16831,place,place/Waidhofen an der Ybbs,Waidhofen an der Ybbs
+HZ-16831,building,"building/Waidhofen an der Ybbs, Pfarrkirche","Waidhofen an der Ybbs, Pfarrkirche"
+HZ-16831,artist,artist/Sixtus Schmuttermeier,Sixtus Schmuttermeier
+HZ-16831,period,period/1460–1469,1460–1469
+HZ-16832r,other_face,HZ-16832v,HZ-16832
+HZ-16832r,place,place/Straßburg,Straßburg
+HZ-16832r,building,"building/Straßburg, Münster","Straßburg, Münster"
+HZ-16832r,artist,artist/Ulrich von Ensingen,Ulrich von Ensingen
+HZ-16832r,period,period/1410–1419,1410–1419
+HZ-16832v,artist,artist/Zugeschrieben an: Ulrich von Ensingen,Zugeschrieben an: Ulrich von Ensingen
+HZ-16832v,period,period/1400–1409,1400–1409
+HZ-16833,period,period/1500–1509,1500–1509
+HZ-16834r,other_face,HZ-16834v,HZ-16834
+HZ-16834r,place,place/Wien,Wien
+HZ-16834r,building,"building/Wien, Stephansdom","Wien, Stephansdom"
+HZ-16834r,period,period/1510–1519,1510–1519
+HZ-16834v,artist,artist/Zugeschrieben an:  Unbekannt,Zugeschrieben an:  Unbekannt
+HZ-16834v,period,period/1510–1519,1510–1519
+HZ-16835r,catalogue_link,HZ-16843,https://collection.kunstsammlungenakademie.at.zetcom.net/de/collection/item/66538/
+HZ-16835r,other_face,HZ-16835v,HZ-16835
+HZ-16835r,place,place/Melk (?),Melk (?)
+HZ-16835r,building,"building/Melk (?), Stiftskirche","Melk (?), Stiftskirche"
+HZ-16835r,artist,artist/Laurenz Spenning,Laurenz Spenning
+HZ-16835r,period,period/1450–1459,1450–1459
+HZ-16835v,catalogue_link,HZ-17022,https://collection.kunstsammlungenakademie.at.zetcom.net/de/collection/item/16472/
+HZ-16835v,place,place/Donnersmark,Donnersmark
+HZ-16835v,building,"building/Donnersmark, Pfarrkirche","Donnersmark, Pfarrkirche"
+HZ-16835v,artist,artist/Zugeschrieben an: Laurenz Spenning,Zugeschrieben an: Laurenz Spenning
+HZ-16835v,period,period/1450–1459,1450–1459
+HZ-16836r,other_face,HZ-16836v,HZ-16836
+HZ-16836r,place,place/Wien,Wien
+HZ-16836r,building,"building/Wien, Rathaus","Wien, Rathaus"
+HZ-16836r,artist,artist/Laurenz Spenning,Laurenz Spenning
+HZ-16836r,period,period/1470–1479,1470–1479
+HZ-16836v,place,place/Wien,Wien
+HZ-16836v,building,"building/Wien, Rathaus","Wien, Rathaus"
+HZ-16836v,artist,artist/Laurenz Spenning,Laurenz Spenning
+HZ-16836v,period,period/1460–1469,1460–1469
+HZ-16837,place,place/Wien,Wien
+HZ-16837,building,"building/Wien, Stephansdom (?)","Wien, Stephansdom (?)"
+HZ-16837,artist,artist/Zugeschrieben an: Laurenz Spenning,Zugeschrieben an: Laurenz Spenning
+HZ-16837,period,period/1460–1469,1460–1469
+HZ-16838,motif,"motif/Fragment eines Wasserzeichens, unkenntlich","Fragment eines Wasserzeichens, unkenntlich"
+HZ-16839,period,period/1500–1509,1500–1509
+HZ-16839,motif,motif/Ochsenkopf,Ochsenkopf
+HZ-16839,meder,meder/19,19
+HZ-16840,place,place/Wien,Wien
+HZ-16840,building,"building/Wien, Stephansdom","Wien, Stephansdom"
+HZ-16840,artist,artist/Laurenz Spenning,Laurenz Spenning
+HZ-16840,period,period/1470–1479,1470–1479
+HZ-16840,motif,motif/Waage,Waage
+HZ-16841,place,place/Kuttenberg,Kuttenberg
+HZ-16841,building,"building/Kuttenberg, Barbarakirche","Kuttenberg, Barbarakirche"
+HZ-16841,motif,motif/Kopf eines Mannes mit gekrausten Haaren und Stirnbinde u,Kopf eines Mannes mit gekrausten Haaren und Stirnbinde u
+HZ-16842r,other_face,HZ-16842v,HZ-16842
+HZ-16842r,place,place/Wien,Wien
+HZ-16842r,building,"building/Wien, Stephansdom","Wien, Stephansdom"
+HZ-16842r,artist,artist/Laurenz Spenning,Laurenz Spenning
+HZ-16842r,period,period/1460–1469,1460–1469
+HZ-16842r,motif,motif/Posthorn,Posthorn
+HZ-16842v,place,place/Wien,Wien
+HZ-16842v,building,"building/Wien, Stephansdom","Wien, Stephansdom"
+HZ-16842v,artist,artist/Laurenz Spenning,Laurenz Spenning
+HZ-16842v,period,period/1460–1469,1460–1469
+HZ-16842v,motif,motif/Posthorn,Posthorn
+HZ-16843,catalogue_link,HZ-16835r,https://collection.kunstsammlungenakademie.at.zetcom.net/de/collection/item/16482/
+HZ-16843,place,place/Melk,Melk
+HZ-16843,building,"building/Melk, Stiftskirche","Melk, Stiftskirche"
+HZ-16843,period,period/1450–1459,1450–1459
+HZ-16843,motif,motif/Waage,Waage
+HZ-16844r,other_face,HZ-16844v,HZ-16844
+HZ-16844r,place,place/Esslingen,Esslingen
+HZ-16844r,building,"building/Esslingen, Spitalskirche (?)","Esslingen, Spitalskirche (?)"
+HZ-16844r,artist,artist/Zugeschrieben an: Matthäus Böblinger,Zugeschrieben an: Matthäus Böblinger
+HZ-16844r,period,period/1480–1489,1480–1489
+HZ-16844r,motif,motif/P,P
+HZ-16844v,period,period/1480–1489,1480–1489
+HZ-16844v,motif,motif/P,P
+HZ-16845,place,place/Straßburg,Straßburg
+HZ-16845,building,"building/Straßburg, Münster","Straßburg, Münster"
+HZ-16845,artist,artist/Jodok Dotzinger,Jodok Dotzinger
+HZ-16845,period,period/1450–1459,1450–1459
+HZ-16845,motif,motif/Ochsenkopf,Ochsenkopf
+HZ-16845,meder,meder/20,20
+HZ-16846,place,place/Augsburg,Augsburg
+HZ-16846,building,"building/Augsburg, Dom","Augsburg, Dom"
+HZ-16846,period,period/1500–1509,1500–1509
+HZ-16846,motif,motif/Ochsenkopf,Ochsenkopf
+HZ-16847r,other_face,HZ-16847v,HZ-16847
+HZ-16847r,artist,artist/Zugeschrieben an: Laurenz Spenning,Zugeschrieben an: Laurenz Spenning
+HZ-16847r,period,period/1460–1469,1460–1469
+HZ-16847r,motif,motif/Ochsenkopf,Ochsenkopf
+HZ-16847v,artist,artist/Zugeschrieben an: Laurenz Spenning,Zugeschrieben an: Laurenz Spenning
+HZ-16847v,period,period/1460–1469,1460–1469
+HZ-16847v,motif,motif/Ochsenkopf,Ochsenkopf
+HZ-16848,artist,artist/Zugeschrieben an: Laurenz Spenning,Zugeschrieben an: Laurenz Spenning
+HZ-16848,period,period/1470–1479,1470–1479
+HZ-16848,motif,motif/Waage,Waage
+HZ-16848,meder,meder/43,43
+HZ-16849r,other_face,HZ-16849v,HZ-16849
+HZ-16849r,place,place/Wien,Wien
+HZ-16849r,building,"building/Wien, Stephansdom","Wien, Stephansdom"
+HZ-16849r,motif,motif/Anker,Anker
+HZ-16849v,motif,motif/Anker,Anker
+HZ-16850r,other_face,HZ-16850v,HZ-16850
+HZ-16850r,place,place/Ulm,Ulm
+HZ-16850r,building,"building/Ulm, Münster","Ulm, Münster"
+HZ-16850r,artist,artist/Zugeschrieben an: Laurenz Spenning,Zugeschrieben an: Laurenz Spenning
+HZ-16850r,period,period/1460–1469,1460–1469
+HZ-16850r,motif,motif/Waage,Waage
+HZ-16850v,artist,artist/Zugeschrieben an: Laurenz Spenning,Zugeschrieben an: Laurenz Spenning
+HZ-16850v,period,period/1460–1469,1460–1469
+HZ-16850v,motif,motif/Waage,Waage
+HZ-16851,place,place/Wien,Wien
+HZ-16851,building,"building/Wien, Stephansdom","Wien, Stephansdom"
+HZ-16851,artist,artist/Zugeschrieben an: Laurenz Spenning,Zugeschrieben an: Laurenz Spenning
+HZ-16851,period,period/1460–1469,1460–1469
+HZ-16851,motif,motif/Glocke,Glocke
+HZ-16852,place,place/Meisenheim,Meisenheim
+HZ-16852,building,"building/Meisenheim, Schlosskirche (?)","Meisenheim, Schlosskirche (?)"
+HZ-16852,period,period/1480–1489,1480–1489
+HZ-16852,motif,motif/Hand,Hand
+HZ-16853r,other_face,HZ-16853v,HZ-16853
+HZ-16853r,artist,artist/Zugeschrieben an:  Wiener Dombauhütte,Zugeschrieben an:  Wiener Dombauhütte
+HZ-16853r,period,period/1470–1479,1470–1479
+HZ-16853r,motif,motif/Waage,Waage
+HZ-16853r,meder,meder/42,42
+HZ-16853v,period,period/1470–1479,1470–1479
+HZ-16853v,motif,motif/Waage,Waage
+HZ-16853v,meder,meder/42,42
+HZ-16854r,other_face,HZ-16854v,HZ-16854
+HZ-16854r,place,place/Wien,Wien
+HZ-16854r,building,"building/Wien, Stephansdom","Wien, Stephansdom"
+HZ-16854r,artist,artist/Laurenz Spenning,Laurenz Spenning
+HZ-16854r,period,period/1460–1469,1460–1469
+HZ-16854r,motif,motif/Posthorn,Posthorn
+HZ-16854r,meder,meder/38,38
+HZ-16854v,place,place/Wien,Wien
+HZ-16854v,building,"building/Wien, Stephansdom","Wien, Stephansdom"
+HZ-16854v,artist,artist/Laurenz Spenning,Laurenz Spenning
+HZ-16854v,period,period/1460–1469,1460–1469
+HZ-16854v,motif,motif/Posthorn,Posthorn
+HZ-16854v,meder,meder/38,38
+HZ-16855,place,place/Wien,Wien
+HZ-16855,building,"building/Wien, Stephansdom","Wien, Stephansdom"
+HZ-16855,artist,artist/Nach: Anton Pilgram,Nach: Anton Pilgram
+HZ-16855,period,period/1510–1519,1510–1519
+HZ-16855,motif,motif/Anker,Anker
+HZ-16855,meder,meder/54,54
+HZ-16856,place,place/Wien,Wien
+HZ-16856,building,"building/Wien, Stephansdom","Wien, Stephansdom"
+HZ-16856,artist,artist/Zugeschrieben an: Jörg Öchsl,Zugeschrieben an: Jörg Öchsl
+HZ-16856,period,period/1510–1519,1510–1519
+HZ-16856,motif,motif/Anker,Anker
+HZ-16857,period,period/1520–1529,1520–1529
+HZ-16857,motif,motif/Waage,Waage
+HZ-16858r,other_face,HZ-16858v,HZ-16858
+HZ-16858r,period,period/1510–1519,1510–1519
+HZ-16858r,motif,motif/Anker,Anker
+HZ-16858r,meder,meder/55,55
+HZ-16858v,period,period/1510–1519,1510–1519
+HZ-16858v,motif,motif/Anker,Anker
+HZ-16858v,meder,meder/55,55
+HZ-16859r,other_face,HZ-16859v,HZ-16859
+HZ-16859r,artist,artist/Michel Fröschl,Michel Fröschl
+HZ-16859r,period,period/1520–1529,1520–1529
+HZ-16859r,motif,motif/Waage,Waage
+HZ-16859v,artist,artist/Zugeschrieben an: Michel Fröschl,Zugeschrieben an: Michel Fröschl
+HZ-16859v,period,period/1520–1529,1520–1529
+HZ-16859v,motif,motif/Waage,Waage
+HZ-16860,place,place/Wien,Wien
+HZ-16860,building,"building/Wien, Rathaus","Wien, Rathaus"
+HZ-16860,artist,artist/Zugeschrieben an: Laurenz Spenning,Zugeschrieben an: Laurenz Spenning
+HZ-16860,period,period/1450–1459,1450–1459
+HZ-16860,motif,motif/Waage,Waage
+HZ-16861r,other_face,HZ-16861v,HZ-16861
+HZ-16861r,period,period/1490–1499,1490–1499
+HZ-16861r,motif,motif/Ochsenkopf,Ochsenkopf
+HZ-16861r,meder,meder/11,11
+HZ-16861v,period,period/1490–1499,1490–1499
+HZ-16861v,motif,motif/Ochsenkopf,Ochsenkopf
+HZ-16861v,meder,meder/11,11
+HZ-16862r,other_face,HZ-16862v,HZ-16862
+HZ-16862r,artist,artist/Wiener Dombauhütte,Wiener Dombauhütte
+HZ-16862r,period,period/1460–1469,1460–1469
+HZ-16862r,motif,motif/Posthorn,Posthorn
+HZ-16862r,meder,meder/38,38
+HZ-16862v,artist,artist/Wiener Dombauhütte,Wiener Dombauhütte
+HZ-16862v,period,period/1460–1469,1460–1469
+HZ-16862v,motif,motif/Posthorn,Posthorn
+HZ-16862v,meder,meder/38,38
+HZ-16863,place,place/Wien,Wien
+HZ-16863,building,"building/Wien, Stephansdom","Wien, Stephansdom"
+HZ-16863,artist,artist/Zugeschrieben an: Laurenz Spenning,Zugeschrieben an: Laurenz Spenning
+HZ-16863,period,period/1460–1469,1460–1469
+HZ-16863,motif,motif/Waage,Waage
+HZ-16864,period,period/1520–1529,1520–1529
+HZ-16864,motif,motif/Bär,Bär
+HZ-16865r,other_face,HZ-16865v,HZ-16865
+HZ-16865r,place,place/Wien,Wien
+HZ-16865r,building,"building/Wien, Stephansdom","Wien, Stephansdom"
+HZ-16865r,artist,artist/Zugeschrieben an: Laurenz Spenning,Zugeschrieben an: Laurenz Spenning
+HZ-16865r,period,period/1460–1469,1460–1469
+HZ-16865v,catalogue_link,HZ-16932r,https://collection.kunstsammlungenakademie.at.zetcom.net/de/collection/item/16568/
+HZ-16865v,place,place/Wien,Wien
+HZ-16865v,building,"building/Wien, Stephansdom","Wien, Stephansdom"
+HZ-16865v,artist,artist/Zugeschrieben an: Laurenz Spenning,Zugeschrieben an: Laurenz Spenning
+HZ-16865v,period,period/1460–1469,1460–1469
+HZ-16866r,other_face,HZ-16866v,HZ-16866
+HZ-16866r,artist,artist/Werkstatt von: Laurenz Spenning,Werkstatt von: Laurenz Spenning
+HZ-16866r,period,period/1470–1479,1470–1479
+HZ-16867r,other_face,HZ-16867v,HZ-16867
+HZ-16867r,place,place/Krems (?),Krems (?)
+HZ-16867r,building,"building/Krems (?), Piaristenkirche","Krems (?), Piaristenkirche"
+HZ-16867r,artist,artist/Laurenz Spenning,Laurenz Spenning
+HZ-16867r,period,period/1460–1469,1460–1469
+HZ-16867v,place,place/Wien,Wien
+HZ-16867v,building,"building/Wien, Stephansdom","Wien, Stephansdom"
+HZ-16867v,artist,artist/Zugeschrieben an: Laurenz Spenning,Zugeschrieben an: Laurenz Spenning
+HZ-16867v,period,period/1460–1469,1460–1469
+HZ-16868r,other_face,HZ-16868v,HZ-16868
+HZ-16868r,period,period/1510–1519,1510–1519
+HZ-16868r,motif,motif/Anker,Anker
+HZ-16868r,meder,meder/54,54
+HZ-16868v,period,period/1510–1519,1510–1519
+HZ-16868v,motif,motif/Anker,Anker
+HZ-16868v,meder,meder/54,54
+HZ-16869,place,place/Freiburg,Freiburg
+HZ-16869,building,"building/Freiburg, Münster","Freiburg, Münster"
+HZ-16869,period,period/1350–1359,1350–1359
+HZ-16870r,other_face,HZ-16870v,HZ-16870
+HZ-16870r,artist,artist/Zugeschrieben an: Laurenz Spenning,Zugeschrieben an: Laurenz Spenning
+HZ-16870r,motif,motif/Waage,Waage
+HZ-16870v,catalogue_link,HZ-16882,https://collection.kunstsammlungenakademie.at.zetcom.net/de/collection/item/16577/
+HZ-16870v,place,place/Gaming,Gaming
+HZ-16870v,building,"building/Gaming, Kartause","Gaming, Kartause"
+HZ-16870v,artist,artist/Zugeschrieben an: Laurenz Spenning,Zugeschrieben an: Laurenz Spenning
+HZ-16870v,period,period/1450–1459,1450–1459
+HZ-16871r,other_face,HZ-16871v,HZ-16871
+HZ-16871r,place,place/Regensburg,Regensburg
+HZ-16871r,building,"building/Regensburg, Dom","Regensburg, Dom"
+HZ-16871r,period,period/1390–1399,1390–1399
+HZ-16872r,other_face,HZ-16872v,HZ-16872
+HZ-16872r,place,place/Wien,Wien
+HZ-16872r,building,"building/Wien, Stephansdom","Wien, Stephansdom"
+HZ-16872r,artist,artist/Laurenz Spenning,Laurenz Spenning
+HZ-16872r,period,period/1460–1469,1460–1469
+HZ-16872v,place,place/Wien,Wien
+HZ-16872v,building,"building/Wien, Stephansdom","Wien, Stephansdom"
+HZ-16872v,artist,artist/Laurenz Spenning,Laurenz Spenning
+HZ-16872v,period,period/1470–1479,1470–1479
+HZ-16873,place,place/Köln,Köln
+HZ-16873,building,"building/Köln, Dom","Köln, Dom"
+HZ-16873,period,period/1350–1359,1350–1359
+HZ-16874,place,place/Freiburg,Freiburg
+HZ-16874,building,"building/Freiburg, Münster","Freiburg, Münster"
+HZ-16874,period,period/1400–1409,1400–1409
+HZ-16875r,other_face,HZ-16875v,HZ-16875
+HZ-16875r,period,period/1520–1529,1520–1529
+HZ-16875r,motif,motif/Krone,Krone
+HZ-16875r,meder,meder/8,8
+HZ-16875v,period,period/1520–1529,1520–1529
+HZ-16875v,motif,motif/Krone,Krone
+HZ-16875v,meder,meder/8,8
+HZ-16876,place,place/Steyr,Steyr
+HZ-16876,building,"building/Steyr, Stadtpfarrkirche","Steyr, Stadtpfarrkirche"
+HZ-16876,artist,artist/Zugeschrieben an: Laurenz Spenning,Zugeschrieben an: Laurenz Spenning
+HZ-16876,period,period/1470–1479,1470–1479
+HZ-16876,motif,motif/Waage,Waage
+HZ-16877,artist,artist/Zugeschrieben an:  Wiener Dombauhütte,Zugeschrieben an:  Wiener Dombauhütte
+HZ-16877,period,period/1480–1489,1480–1489
+HZ-16877,motif,motif/Anker,Anker
+HZ-16877,meder,meder/53,53
+HZ-16878r,other_face,HZ-16878v,HZ-16878
+HZ-16878r,artist,artist/Zugeschrieben an: Laurenz Spenning,Zugeschrieben an: Laurenz Spenning
+HZ-16878r,period,period/1460–1469,1460–1469
+HZ-16878r,motif,motif/Waage,Waage
+HZ-16878v,artist,artist/Zugeschrieben an: Laurenz Spenning,Zugeschrieben an: Laurenz Spenning
+HZ-16878v,period,period/1460–1469,1460–1469
+HZ-16878v,motif,motif/Waage,Waage
+HZ-16879r,other_face,HZ-16879v,HZ-16879
+HZ-16879r,period,period/1510–1519,1510–1519
+HZ-16880,period,period/1550–1559,1550–1559
+HZ-16880,motif,motif/Bär,Bär
+HZ-16882,catalogue_link,HZ-16870v,https://collection.kunstsammlungenakademie.at.zetcom.net/de/collection/item/16624/
+HZ-16882,place,place/Gaming,Gaming
+HZ-16882,building,"building/Gaming, Kartause","Gaming, Kartause"
+HZ-16882,artist,artist/Zugeschrieben an: Laurenz Spenning,Zugeschrieben an: Laurenz Spenning
+HZ-16882,period,period/1450–1459,1450–1459
+HZ-16882,motif,motif/Ochsenkopf,Ochsenkopf
+HZ-16883,catalogue_link,HZ-16962r,https://collection.kunstsammlungenakademie.at.zetcom.net/de/collection/item/16629/
+HZ-16883,catalogue_link,HZ-17053r,https://collection.kunstsammlungenakademie.at.zetcom.net/de/collection/item/16629/
+HZ-16883,catalogue_link,HZ-17068r,https://collection.kunstsammlungenakademie.at.zetcom.net/de/collection/item/16629/
+HZ-16883,place,place/Meisenheim,Meisenheim
+HZ-16883,building,"building/Meisenheim, Schlosskirche","Meisenheim, Schlosskirche"
+HZ-16883,period,period/1500–1509,1500–1509
+HZ-16883,motif,motif/Krüglein mit Blume,Krüglein mit Blume
+HZ-16883,meder,meder/36,36
+HZ-16884,place,place/Esslingen,Esslingen
+HZ-16884,building,"building/Esslingen, Sakramentshaus","Esslingen, Sakramentshaus"
+HZ-16884,artist,artist/Lorenz Lechler,Lorenz Lechler
+HZ-16884,period,period/1510–1519,1510–1519
+HZ-16885r,other_face,HZ-16885v,HZ-16885
+HZ-16885r,period,period/1500–1509,1500–1509
+HZ-16885v,period,period/1500–1509,1500–1509
+HZ-16886r,other_face,HZ-16886v,HZ-16886
+HZ-16886r,period,period/1500–1509,1500–1509
+HZ-16886v,period,period/1500–1509,1500–1509
+HZ-16887r,other_face,HZ-16887v,HZ-16887
+HZ-16887r,period,period/1480–1489,1480–1489
+HZ-16887r,motif,motif/P,P
+HZ-16887r,meder,meder/59,59
+HZ-16887v,catalogue_link,HZ-16984r,https://collection.kunstsammlungenakademie.at.zetcom.net/de/collection/item/16654/
+HZ-16887v,catalogue_link,HZ-17057r,https://collection.kunstsammlungenakademie.at.zetcom.net/de/collection/item/16654/
+HZ-16887v,period,period/1480–1489,1480–1489
+HZ-16887v,motif,motif/P,P
+HZ-16887v,meder,meder/59,59
+HZ-16888,period,period/1470–1479,1470–1479
+HZ-16888,motif,motif/Posthorn,Posthorn
+HZ-16889,period,period/1450–1459,1450–1459
+HZ-16890r,catalogue_link,HZ-16975r,https://collection.kunstsammlungenakademie.at.zetcom.net/de/collection/item/16657/
+HZ-16890r,catalogue_link,HZ-17026,https://collection.kunstsammlungenakademie.at.zetcom.net/de/collection/item/16657/
+HZ-16890r,other_face,HZ-16890v,HZ-16890
+HZ-16890r,place,place/Wien,Wien
+HZ-16890r,building,"building/Wien, ehemalige Magdalenenkapelle bei St. Stephan","Wien, ehemalige Magdalenenkapelle bei St. Stephan"
+HZ-16890r,artist,artist/Zugeschrieben an: Laurenz Spenning,Zugeschrieben an: Laurenz Spenning
+HZ-16890r,period,period/1460–1469,1460–1469
+HZ-16890v,catalogue_link,HZ-17029,https://collection.kunstsammlungenakademie.at.zetcom.net/de/collection/item/16658/
+HZ-16890v,catalogue_link,HZ-17052r,https://collection.kunstsammlungenakademie.at.zetcom.net/de/collection/item/16658/
+HZ-16890v,place,place/Steyr,Steyr
+HZ-16890v,building,"building/Steyr, Stadtkirche","Steyr, Stadtkirche"
+HZ-16890v,artist,artist/Zugeschrieben an: Laurenz Spenning,Zugeschrieben an: Laurenz Spenning
+HZ-16890v,period,period/1460–1469,1460–1469
+HZ-16891,artist,artist/Zugeschrieben an: Laurenz Spenning,Zugeschrieben an: Laurenz Spenning
+HZ-16891,period,period/1450–1459,1450–1459
+HZ-16891,motif,motif/Waage,Waage
+HZ-16892r,other_face,HZ-16892v,HZ-16892
+HZ-16892r,period,period/1520–1529,1520–1529
+HZ-16892r,motif,motif/Krone,Krone
+HZ-16892r,meder,meder/7,7
+HZ-16892v,period,period/1520–1529,1520–1529
+HZ-16892v,motif,motif/Krone,Krone
+HZ-16892v,meder,meder/7,7
+HZ-16893r,other_face,HZ-16893v,HZ-16893
+HZ-16893r,artist,artist/Zugeschrieben an: Laurenz Spenning,Zugeschrieben an: Laurenz Spenning
+HZ-16893r,motif,motif/Ochsenkopf,Ochsenkopf
+HZ-16893v,period,period/1460–1469,1460–1469
+HZ-16893v,motif,motif/Ochsenkopf,Ochsenkopf
+HZ-16894r,other_face,HZ-16894v,HZ-16894
+HZ-16894r,period,period/1470–1479,1470–1479
+HZ-16894r,motif,motif/Waage,Waage
+HZ-16894v,period,period/1470–1479,1470–1479
+HZ-16894v,motif,motif/Waage,Waage
+HZ-16895,period,period/1520–1529,1520–1529
+HZ-16895,motif,motif/Waage,Waage
+HZ-16896r,other_face,HZ-16896v,HZ-16896
+HZ-16896r,artist,artist/Zugeschrieben an: Lorenz Lechler,Zugeschrieben an: Lorenz Lechler
+HZ-16896r,period,period/1490–1499,1490–1499
+HZ-16896r,motif,motif/Waage,Waage
+HZ-16896v,period,period/1490–1499,1490–1499
+HZ-16896v,motif,motif/Waage,Waage
+HZ-16897r,catalogue_link,HZ-16965,https://collection.kunstsammlungenakademie.at.zetcom.net/de/collection/item/16669/
+HZ-16897r,other_face,HZ-16897v,HZ-16897
+HZ-16897r,period,period/1480–1489,1480–1489
+HZ-16897r,motif,motif/Leiter,Leiter
+HZ-16897r,meder,meder/49,49
+HZ-16897v,motif,motif/Leiter,Leiter
+HZ-16897v,meder,meder/49,49
+HZ-16898,period,period/1540–1549,1540–1549
+HZ-16898,motif,motif/Anker,Anker
+HZ-16898,meder,meder/56,56
+HZ-16899r,other_face,HZ-16899v,HZ-16899
+HZ-16899r,period,period/1520–1529,1520–1529
+HZ-16899v,period,period/1520–1529,1520–1529
+HZ-16900,period,period/1430–1439,1430–1439
+HZ-16900,motif,motif/Ochsenkopf,Ochsenkopf
+HZ-16900,meder,meder/14,14
+HZ-16901r,other_face,HZ-16901v,HZ-16901
+HZ-16901r,period,period/1470–1479,1470–1479
+HZ-16901r,motif,motif/Waage,Waage
+HZ-16901v,period,period/1470–1479,1470–1479
+HZ-16901v,motif,motif/Waage,Waage
+HZ-16902,period,period/1510–1519,1510–1519
+HZ-16902,motif,motif/Anker,Anker
+HZ-16902,meder,meder/53,53
+HZ-16903,artist,artist/Nachfolger von: Jodok Dotzinger,Nachfolger von: Jodok Dotzinger
+HZ-16903,period,period/1510–1519,1510–1519
+HZ-16903,motif,motif/Krone,Krone
+HZ-16903,meder,meder/9,9
+HZ-16904r,other_face,HZ-16904v,HZ-16904
+HZ-16904r,artist,artist/Zugeschrieben an: Laurenz Spenning,Zugeschrieben an: Laurenz Spenning
+HZ-16904r,period,period/1470–1479,1470–1479
+HZ-16905,motif,motif/Dreiberg,Dreiberg
+HZ-16906r,other_face,HZ-16906v,HZ-16906
+HZ-16906v,place,place/Wien,Wien
+HZ-16906v,building,"building/Wien, Stephansdom","Wien, Stephansdom"
+HZ-16906v,period,period/1510–1519,1510–1519
+HZ-16907r,other_face,HZ-16907v,HZ-16907
+HZ-16907r,motif,motif/Posthorn,Posthorn
+HZ-16907r,meder,meder/39,39
+HZ-16907v,motif,motif/Posthorn,Posthorn
+HZ-16908,period,period/1520–1529,1520–1529
+HZ-16908,motif,motif/Lilie,Lilie
+HZ-16908,meder,meder/30,30
+HZ-16909r,other_face,HZ-16909v,HZ-16909
+HZ-16909r,period,period/1520–1529,1520–1529
+HZ-16909r,motif,motif/Krone,Krone
+HZ-16909r,meder,meder/7,7
+HZ-16909v,period,period/1520–1529,1520–1529
+HZ-16909v,motif,motif/Krone,Krone
+HZ-16909v,meder,meder/7,7
+HZ-16910r,other_face,HZ-16910v,HZ-16910
+HZ-16910r,period,period/1480–1489,1480–1489
+HZ-16910r,motif,motif/Ochsenkopf,Ochsenkopf
+HZ-16910r,meder,meder/12,12
+HZ-16910v,period,period/1480–1489,1480–1489
+HZ-16910v,motif,motif/Ochsenkopf,Ochsenkopf
+HZ-16910v,meder,meder/12,12
+HZ-16911r,other_face,HZ-16911v,HZ-16911
+HZ-16911r,period,period/1480–1489,1480–1489
+HZ-16911r,motif,motif/Waage,Waage
+HZ-16911r,meder,meder/42,42
+HZ-16911v,period,period/1480–1489,1480–1489
+HZ-16911v,motif,motif/Waage,Waage
+HZ-16911v,meder,meder/42,42
+HZ-16912,period,period/1510–1519,1510–1519
+HZ-16912,motif,motif/Krone,Krone
+HZ-16912,meder,meder/9,9
+HZ-16913r,other_face,HZ-16913v,HZ-16913
+HZ-16914r,catalogue_link,HZ-17027r,https://collection.kunstsammlungenakademie.at.zetcom.net/de/collection/item/16739/
+HZ-16914r,other_face,HZ-16914v,HZ-16914
+HZ-16914r,artist,artist/Zugeschrieben an:  Unbekannt,Zugeschrieben an:  Unbekannt
+HZ-16914r,period,period/1450–1459,1450–1459
+HZ-16914r,motif,motif/Waage,Waage
+HZ-16914r,meder,meder/43,43
+HZ-16914v,motif,motif/Waage,Waage
+HZ-16914v,meder,meder/43,43
+HZ-16915r,other_face,HZ-16915v,HZ-16915
+HZ-16915r,place,place/Wien,Wien
+HZ-16915r,building,"building/Wien, Stephansdom","Wien, Stephansdom"
+HZ-16915r,period,period/1490–1499,1490–1499
+HZ-16915r,motif,motif/Ochsenkopf,Ochsenkopf
+HZ-16915r,meder,meder/17,17
+HZ-16915v,period,period/1490–1499,1490–1499
+HZ-16915v,motif,motif/Ochsenkopf,Ochsenkopf
+HZ-16915v,meder,meder/17,17
+HZ-16916,place,place/Straßburg,Straßburg
+HZ-16916,building,"building/Straßburg, Münster","Straßburg, Münster"
+HZ-16916,period,period/1480–1489,1480–1489
+HZ-16917,artist,artist/Zugeschrieben an: Anton Pilgram,Zugeschrieben an: Anton Pilgram
+HZ-16917,period,period/1520–1529,1520–1529
+HZ-16917,motif,motif/Lilie,Lilie
+HZ-16918r,other_face,HZ-16918v,HZ-16918
+HZ-16918r,artist,artist/Zugeschrieben an: Laurenz Spenning,Zugeschrieben an: Laurenz Spenning
+HZ-16918r,motif,motif/Dreiberg,Dreiberg
+HZ-16918r,meder,meder/3,3
+HZ-16918v,catalogue_link,HZ-16974,https://collection.kunstsammlungenakademie.at.zetcom.net/de/collection/item/16746/
+HZ-16918v,place,place/Gaming,Gaming
+HZ-16918v,building,"building/Gaming, Kartause","Gaming, Kartause"
+HZ-16918v,artist,artist/Zugeschrieben an: Laurenz Spenning,Zugeschrieben an: Laurenz Spenning
+HZ-16918v,period,period/1450–1459,1450–1459
+HZ-16918v,motif,motif/Dreiberg,Dreiberg
+HZ-16918v,meder,meder/3,3
+HZ-16919r,other_face,HZ-16919v,HZ-16919
+HZ-16919r,period,period/1500–1509,1500–1509
+HZ-16919r,motif,motif/Ochsenkopf,Ochsenkopf
+HZ-16919v,period,period/1500–1509,1500–1509
+HZ-16919v,motif,motif/Ochsenkopf,Ochsenkopf
+HZ-16920,catalogue_link,HZ-17033,https://collection.kunstsammlungenakademie.at.zetcom.net/de/collection/item/16753/
+HZ-16920,place,place/Gaming,Gaming
+HZ-16920,building,"building/Gaming, Kartause","Gaming, Kartause"
+HZ-16920,period,period/1450–1459,1450–1459
+HZ-16920,motif,motif/Waage,Waage
+HZ-16921r,other_face,HZ-16921v,HZ-16921
+HZ-16921r,period,period/1520–1529,1520–1529
+HZ-16921r,motif,motif/Lilie,Lilie
+HZ-16921r,meder,meder/30,30
+HZ-16921v,place,place/Wien,Wien
+HZ-16921v,building,"building/Wien, Maria am Gestade","Wien, Maria am Gestade"
+HZ-16921v,artist,artist/Gregor Hauser,Gregor Hauser
+HZ-16921v,period,period/1520–1529,1520–1529
+HZ-16921v,motif,motif/Lilie,Lilie
+HZ-16921v,meder,meder/30,30
+HZ-16922r,other_face,HZ-16922v,HZ-16922
+HZ-16922r,period,period/1520–1529,1520–1529
+HZ-16922r,motif,motif/Ochsenkopf,Ochsenkopf
+HZ-16922v,period,period/1520–1529,1520–1529
+HZ-16922v,motif,motif/Ochsenkopf,Ochsenkopf
+HZ-16923,place,place/Schwäbisch Gmünd,Schwäbisch Gmünd
+HZ-16923,building,"building/Schwäbisch Gmünd, Münster Heiligkreuz","Schwäbisch Gmünd, Münster Heiligkreuz"
+HZ-16923,period,period/1470–1479,1470–1479
+HZ-16923,motif,motif/Ochsenkopf,Ochsenkopf
+HZ-16923,meder,meder/16,16
+HZ-16924r,other_face,HZ-16924v,HZ-16924
+HZ-16924r,period,period/1470–1479,1470–1479
+HZ-16924r,motif,motif/Posthorn,Posthorn
+HZ-16924v,period,period/1470–1479,1470–1479
+HZ-16924v,motif,motif/Posthorn,Posthorn
+HZ-16925,catalogue_link,HZ-16995r,https://collection.kunstsammlungenakademie.at.zetcom.net/de/collection/item/16761/
+HZ-16925,place,place/Pressburg,Pressburg
+HZ-16925,building,"building/Pressburg, Dom","Pressburg, Dom"
+HZ-16925,artist,artist/Zugeschrieben an: Laurenz Spenning,Zugeschrieben an: Laurenz Spenning
+HZ-16925,period,period/1450–1459,1450–1459
+HZ-16925,motif,motif/Waage,Waage
+HZ-16926,period,period/1500–1509,1500–1509
+HZ-16926,motif,motif/Ochsenkopf,Ochsenkopf
+HZ-16927,artist,artist/Anton Pilgram,Anton Pilgram
+HZ-16927,motif,motif/Anker,Anker
+HZ-16928,artist,artist/Zugeschrieben an: Anton Pilgram,Zugeschrieben an: Anton Pilgram
+HZ-16928,period,period/1510–1519,1510–1519
+HZ-16928,motif,motif/Lilie,Lilie
+HZ-16928,meder,meder/30,30
+HZ-16929,period,period/1520–1529,1520–1529
+HZ-16929,motif,motif/Waage,Waage
+HZ-16929,meder,meder/44,44
+HZ-16930r,other_face,HZ-16930v,HZ-16930
+HZ-16930r,period,period/1480–1489,1480–1489
+HZ-16930r,motif,motif/unkenntlich,unkenntlich
+HZ-16930v,motif,motif/unkenntlich,unkenntlich
+HZ-16931r,other_face,HZ-16931v,HZ-16931
+HZ-16931r,artist,artist/Schule von: Anton Pilgram,Schule von: Anton Pilgram
+HZ-16931r,period,period/1510–1519,1510–1519
+HZ-16931r,motif,motif/Anker,Anker
+HZ-16931r,meder,meder/54,54
+HZ-16931v,period,period/1510–1519,1510–1519
+HZ-16931v,motif,motif/Anker,Anker
+HZ-16931v,meder,meder/54,54
+HZ-16932r,catalogue_link,HZ-16865v,https://collection.kunstsammlungenakademie.at.zetcom.net/de/collection/item/16770/
+HZ-16932r,catalogue_link,HZ-16968v,https://collection.kunstsammlungenakademie.at.zetcom.net/de/collection/item/16770/
+HZ-16932r,other_face,HZ-16932v,HZ-16932
+HZ-16932r,place,place/Wien,Wien
+HZ-16932r,building,"building/Wien, Stephansdom","Wien, Stephansdom"
+HZ-16932r,artist,artist/Kopie nach: Laurenz Spenning,Kopie nach: Laurenz Spenning
+HZ-16932r,motif,motif/Waage,Waage
+HZ-16932r,meder,meder/44,44
+HZ-16932v,period,period/1520–1529,1520–1529
+HZ-16932v,motif,motif/Waage,Waage
+HZ-16932v,meder,meder/44,44
+HZ-16933r,other_face,HZ-16933v,HZ-16933
+HZ-16934,period,period/1500–1509,1500–1509
+HZ-16934,motif,motif/Ochsenkopf,Ochsenkopf
+HZ-16934,meder,meder/19,19
+HZ-16935r,other_face,HZ-16935v,HZ-16935
+HZ-16935r,motif,motif/Anker,Anker
+HZ-16935v,motif,motif/Anker,Anker
+HZ-16936r,other_face,HZ-16936v,HZ-16936
+HZ-16936r,place,place/Monzingen,Monzingen
+HZ-16936r,building,"building/Monzingen, Taufkapelle","Monzingen, Taufkapelle"
+HZ-16936r,artist,artist/Wiener Dombauhütte,Wiener Dombauhütte
+HZ-16936r,period,period/1510–1519,1510–1519
+HZ-16936r,motif,motif/Anker,Anker
+HZ-16936r,meder,meder/54,54
+HZ-16936v,period,period/1510–1519,1510–1519
+HZ-16936v,motif,motif/Anker,Anker
+HZ-16936v,meder,meder/54,54
+HZ-16937r,other_face,HZ-16937v,HZ-16937
+HZ-16937r,artist,artist/Zugeschrieben an: Anton Pilgram,Zugeschrieben an: Anton Pilgram
+HZ-16937r,period,period/1510–1519,1510–1519
+HZ-16937r,motif,motif/Stadttor,Stadttor
+HZ-16937r,meder,meder/33,33
+HZ-16937v,period,period/1520–1529,1520–1529
+HZ-16937v,motif,motif/Stadttor,Stadttor
+HZ-16937v,meder,meder/33,33
+HZ-16938,period,period/1520–1529,1520–1529
+HZ-16938,motif,motif/Lilie,Lilie
+HZ-16938,meder,meder/30,30
+HZ-16939,artist,artist/Anton Pilgram,Anton Pilgram
+HZ-16940r,other_face,HZ-16940v,HZ-16940
+HZ-16940r,artist,artist/Zugeschrieben an: Anton Pilgram,Zugeschrieben an: Anton Pilgram
+HZ-16940r,period,period/1510–1519,1510–1519
+HZ-16940r,motif,motif/Ochsenkopf,Ochsenkopf
+HZ-16940r,meder,meder/13,13
+HZ-16940v,artist,artist/Zugeschrieben an: Anton Pilgram,Zugeschrieben an: Anton Pilgram
+HZ-16940v,period,period/1510–1519,1510–1519
+HZ-16940v,motif,motif/Ochsenkopf,Ochsenkopf
+HZ-16940v,meder,meder/13,13
+HZ-16941,place,place/Mödling,Mödling
+HZ-16941,building,"building/Mödling, Othmarskirche","Mödling, Othmarskirche"
+HZ-16941,artist,artist/Zugeschrieben an: Laurenz Spenning,Zugeschrieben an: Laurenz Spenning
+HZ-16941,motif,motif/Zange,Zange
+HZ-16941,meder,meder/48,48
+HZ-16942,artist,artist/Zugeschrieben an: Gregor Hauser,Zugeschrieben an: Gregor Hauser
+HZ-16942,period,period/1510–1519,1510–1519
+HZ-16942,motif,motif/Anker,Anker
+HZ-16942,meder,meder/54,54
+HZ-16943r,other_face,HZ-16943v,HZ-16943
+HZ-16944r,other_face,HZ-16944v,HZ-16944
+HZ-16944r,period,period/1500–1509,1500–1509
+HZ-16944v,period,period/1500–1509,1500–1509
+HZ-16945r,other_face,HZ-16945v,HZ-16945
+HZ-16945r,period,period/1490–1499,1490–1499
+HZ-16945r,motif,motif/Krone,Krone
+HZ-16945r,meder,meder/35,35
+HZ-16945v,period,period/1490–1499,1490–1499
+HZ-16945v,motif,motif/Krone,Krone
+HZ-16945v,meder,meder/35,35
+HZ-16946,artist,artist/Zugeschrieben an: Anton Pilgram,Zugeschrieben an: Anton Pilgram
+HZ-16946,period,period/1510–1519,1510–1519
+HZ-16946,motif,motif/Anker,Anker
+HZ-16947,period,period/1510–1519,1510–1519
+HZ-16947,motif,motif/Anker,Anker
+HZ-16948,place,place/Esslingen,Esslingen
+HZ-16948,building,"building/Esslingen, Liebfrauenkirche","Esslingen, Liebfrauenkirche"
+HZ-16948,artist,artist/Zugeschrieben an: Lorenz Lechler,Zugeschrieben an: Lorenz Lechler
+HZ-16948,period,period/1500–1509,1500–1509
+HZ-16948,motif,motif/Ochsenkopf,Ochsenkopf
+HZ-16948,meder,meder/19,19
+HZ-16949r,other_face,HZ-16949v,HZ-16949
+HZ-16949r,period,period/1510–1519,1510–1519
+HZ-16949v,period,period/1510–1519,1510–1519
+HZ-16950,place,place/Steyr,Steyr
+HZ-16950,building,"building/Steyr, Pfarrkirche","Steyr, Pfarrkirche"
+HZ-16950,artist,artist/Zugeschrieben an: Laurenz Spenning,Zugeschrieben an: Laurenz Spenning
+HZ-16950,period,period/1460–1469,1460–1469
+HZ-16950,motif,motif/Waage,Waage
+HZ-16951,period,period/1510–1519,1510–1519
+HZ-16951,motif,motif/Anker,Anker
+HZ-16951,meder,meder/53,53
+HZ-16952,period,period/1450–1459,1450–1459
+HZ-16952,motif,motif/Dreiberg,Dreiberg
+HZ-16952,meder,meder/6,6
+HZ-16953r,other_face,HZ-16953v,HZ-16953
+HZ-16953r,motif,motif/Anker,Anker
+HZ-16953v,motif,motif/Anker,Anker
+HZ-16955r,other_face,HZ-16955v,HZ-16955
+HZ-16955r,period,period/1500–1509,1500–1509
+HZ-16955r,motif,motif/Waage,Waage
+HZ-16955r,meder,meder/45,45
+HZ-16955v,period,period/1500–1509,1500–1509
+HZ-16955v,motif,motif/Waage,Waage
+HZ-16955v,meder,meder/45,45
+HZ-16956,period,period/1500–1509,1500–1509
+HZ-16956,motif,motif/Waage,Waage
+HZ-16956,meder,meder/45,45
+HZ-16957,place,place/Wien,Wien
+HZ-16957,building,"building/Wien, Stephansdom","Wien, Stephansdom"
+HZ-16957,artist,artist/Zugeschrieben an: Laurenz Spenning,Zugeschrieben an: Laurenz Spenning
+HZ-16957,period,period/1460–1469,1460–1469
+HZ-16957,motif,motif/Waage,Waage
+HZ-16957,meder,meder/46,46
+HZ-16958,catalogue_link,HZ-16824r,https://collection.kunstsammlungenakademie.at.zetcom.net/de/collection/item/16964/
+HZ-16959,artist,artist/Zugeschrieben an: Jörg Öchsl,Zugeschrieben an: Jörg Öchsl
+HZ-16960,period,period/1490–1499,1490–1499
+HZ-16960,motif,motif/Kleeblatt,Kleeblatt
+HZ-16960,meder,meder/31,31
+HZ-16961r,other_face,HZ-16961v,HZ-16961
+HZ-16961r,artist,artist/Zugeschrieben an: Laurenz Spenning,Zugeschrieben an: Laurenz Spenning
+HZ-16962r,catalogue_link,HZ-16883,https://collection.kunstsammlungenakademie.at.zetcom.net/de/collection/item/17032/
+HZ-16962r,other_face,HZ-16962v,HZ-16962
+HZ-16962r,place,place/Meisenheim,Meisenheim
+HZ-16962r,building,"building/Meisenheim, Schlosskirche","Meisenheim, Schlosskirche"
+HZ-16962r,period,period/1500–1509,1500–1509
+HZ-16962r,motif,motif/Waage,Waage
+HZ-16962r,meder,meder/45,45
+HZ-16962v,period,period/1500–1509,1500–1509
+HZ-16962v,motif,motif/Waage,Waage
+HZ-16962v,meder,meder/45,45
+HZ-16963r,other_face,HZ-16963v,HZ-16963
+HZ-16963r,artist,artist/Wiener Dombauhütte,Wiener Dombauhütte
+HZ-16963r,period,period/1510–1519,1510–1519
+HZ-16963r,motif,motif/Anker,Anker
+HZ-16963r,meder,meder/54,54
+HZ-16963v,place,place/Wasserburg am Inn,Wasserburg am Inn
+HZ-16963v,building,"building/Wasserburg am Inn, Jakobskirche","Wasserburg am Inn, Jakobskirche"
+HZ-16963v,artist,artist/Wiener Dombauhütte,Wiener Dombauhütte
+HZ-16963v,period,period/1510–1519,1510–1519
+HZ-16963v,motif,motif/Anker,Anker
+HZ-16963v,meder,meder/54,54
+HZ-16964,period,period/1550–1559,1550–1559
+HZ-16964,motif,motif/Anker,Anker
+HZ-16964,meder,meder/66,66
+HZ-16965,catalogue_link,HZ-16897r,https://collection.kunstsammlungenakademie.at.zetcom.net/de/collection/item/17049/
+HZ-16965,period,period/1480–1489,1480–1489
+HZ-16965,motif,motif/Leiter,Leiter
+HZ-16965,meder,meder/49,49
+HZ-16966r,other_face,HZ-16966v,HZ-16966
+HZ-16967r,other_face,HZ-16967v,HZ-16967
+HZ-16967r,period,period/1500–1509,1500–1509
+HZ-16967r,motif,motif/Waage,Waage
+HZ-16967r,meder,meder/42,42
+HZ-16967v,period,period/1500–1509,1500–1509
+HZ-16967v,motif,motif/Waage,Waage
+HZ-16967v,meder,meder/42,42
+HZ-16968r,other_face,HZ-16968v,HZ-16968
+HZ-16968r,motif,motif/Waage,Waage
+HZ-16968v,catalogue_link,HZ-16932r,https://collection.kunstsammlungenakademie.at.zetcom.net/de/collection/item/17069/
+HZ-16968v,place,place/Wien,Wien
+HZ-16968v,building,"building/Wien, Stephansdom","Wien, Stephansdom"
+HZ-16968v,artist,artist/Zugeschrieben an: Laurenz Spenning,Zugeschrieben an: Laurenz Spenning
+HZ-16968v,period,period/1450–1459,1450–1459
+HZ-16968v,motif,motif/Waage,Waage
+HZ-16969r,other_face,HZ-16969v,HZ-16969
+HZ-16969r,period,period/1500–1509,1500–1509
+HZ-16969r,motif,motif/Anker,Anker
+HZ-16969r,meder,meder/52,52
+HZ-16969v,period,period/1500–1509,1500–1509
+HZ-16969v,motif,motif/Anker,Anker
+HZ-16969v,meder,meder/52,52
+HZ-16970,place,place/Wien,Wien
+HZ-16970,building,"building/Wien, Stephansdom","Wien, Stephansdom"
+HZ-16970,artist,artist/Zugeschrieben an: Laurenz Spenning,Zugeschrieben an: Laurenz Spenning
+HZ-16970,period,period/1460–1469,1460–1469
+HZ-16970,motif,motif/Waage,Waage
+HZ-16970,meder,meder/42,42
+HZ-16971r,other_face,HZ-16971v,HZ-16971
+HZ-16971r,period,period/1500–1509,1500–1509
+HZ-16971r,motif,motif/Baum,Baum
+HZ-16971r,meder,meder/32,32
+HZ-16971v,period,period/1500–1509,1500–1509
+HZ-16971v,motif,motif/Baum,Baum
+HZ-16971v,meder,meder/32,32
+HZ-16972r,other_face,HZ-16972v,HZ-16972
+HZ-16972r,artist,artist/Schule von:  Wiener Dombauhütte,Schule von:  Wiener Dombauhütte
+HZ-16972r,period,period/1510–1519,1510–1519
+HZ-16972r,motif,motif/Anker,Anker
+HZ-16972r,meder,meder/54,54
+HZ-16972v,artist,artist/Schule von:  Wiener Dombauhütte,Schule von:  Wiener Dombauhütte
+HZ-16972v,period,period/1510–1519,1510–1519
+HZ-16972v,motif,motif/Anker,Anker
+HZ-16972v,meder,meder/54,54
+HZ-16973,period,period/1500–1509,1500–1509
+HZ-16974,catalogue_link,HZ-16918v,https://collection.kunstsammlungenakademie.at.zetcom.net/de/collection/item/17114/
+HZ-16974,place,place/Gaming,Gaming
+HZ-16974,building,"building/Gaming, Kartause","Gaming, Kartause"
+HZ-16974,period,period/1450–1459,1450–1459
+HZ-16974,motif,motif/Waage,Waage
+HZ-16975r,catalogue_link,HZ-16890r,https://collection.kunstsammlungenakademie.at.zetcom.net/de/collection/item/17115/
+HZ-16975r,other_face,HZ-16975v,HZ-16975
+HZ-16975r,place,place/Wien,Wien
+HZ-16975r,building,"building/Wien, Magdalenenkapelle","Wien, Magdalenenkapelle"
+HZ-16975r,artist,artist/Zugeschrieben an: Laurenz Spenning,Zugeschrieben an: Laurenz Spenning
+HZ-16975r,period,period/1460–1469,1460–1469
+HZ-16975r,motif,motif/Waage,Waage
+HZ-16975v,artist,artist/Wiener Dombauhütte,Wiener Dombauhütte
+HZ-16975v,motif,motif/Waage,Waage
+HZ-16976r,other_face,HZ-16976v,HZ-16976
+HZ-16976r,artist,artist/Zugeschrieben an:  Wiener Dombauhütte,Zugeschrieben an:  Wiener Dombauhütte
+HZ-16976r,period,period/1520–1529,1520–1529
+HZ-16976r,motif,motif/Lilie,Lilie
+HZ-16976r,meder,meder/30,30
+HZ-16976v,artist,artist/Zugeschrieben an: Gregor Hauser,Zugeschrieben an: Gregor Hauser
+HZ-16976v,period,period/1520–1529,1520–1529
+HZ-16976v,motif,motif/Lilie,Lilie
+HZ-16976v,meder,meder/30,30
+HZ-16977,motif,motif/Augsburger Kelch mit angehängtem A,Augsburger Kelch mit angehängtem A
+HZ-16977,meder,meder/57,57
+HZ-16978,period,period/1500–1509,1500–1509
+HZ-16979,period,period/1450–1459,1450–1459
+HZ-16979,motif,motif/Waage,Waage
+HZ-16979,meder,meder/43,43
+HZ-16980r,other_face,HZ-16980v,HZ-16980
+HZ-16980v,period,period/1490–1499,1490–1499
+HZ-16981,period,period/1520–1529,1520–1529
+HZ-16981,motif,motif/Lilie,Lilie
+HZ-16981,meder,meder/30,30
+HZ-16982r,other_face,HZ-16982v,HZ-16982
+HZ-16982r,period,period/1520–1529,1520–1529
+HZ-16982r,motif,motif/Waage,Waage
+HZ-16982r,meder,meder/44,44
+HZ-16982v,period,period/1520–1529,1520–1529
+HZ-16982v,motif,motif/Waage,Waage
+HZ-16982v,meder,meder/44,44
+HZ-16983,artist,artist/Zugeschrieben an: Laurenz Spenning,Zugeschrieben an: Laurenz Spenning
+HZ-16983,period,period/1450–1459,1450–1459
+HZ-16983,motif,motif/Glocke,Glocke
+HZ-16984r,catalogue_link,HZ-16887v,https://collection.kunstsammlungenakademie.at.zetcom.net/de/collection/item/17128/
+HZ-16984r,other_face,HZ-16984v,HZ-16984
+HZ-16984r,period,period/1490–1499,1490–1499
+HZ-16984r,motif,motif/Ochsenkopf,Ochsenkopf
+HZ-16984v,period,period/1490–1499,1490–1499
+HZ-16984v,motif,motif/Ochsenkopf,Ochsenkopf
+HZ-16985,place,place/Wien,Wien
+HZ-16985,building,"building/Wien, Stephansdom","Wien, Stephansdom"
+HZ-16985,period,period/1520–1529,1520–1529
+HZ-16985,motif,motif/Waage,Waage
+HZ-16985,meder,meder/44,44
+HZ-16986,place,place/Meisenheim,Meisenheim
+HZ-16986,building,"building/Meisenheim, Schlosskirche","Meisenheim, Schlosskirche"
+HZ-16986,artist,artist/Wiener Dombauhütte,Wiener Dombauhütte
+HZ-16986,period,period/1510–1519,1510–1519
+HZ-16986,motif,motif/Anker,Anker
+HZ-16987r,other_face,HZ-16987v,HZ-16987
+HZ-16987r,period,period/1510–1519,1510–1519
+HZ-16987r,motif,motif/Anker,Anker
+HZ-16987r,meder,meder/56,56
+HZ-16987v,period,period/1510–1519,1510–1519
+HZ-16987v,motif,motif/Anker,Anker
+HZ-16987v,meder,meder/56,56
+HZ-16988,period,period/1500–1509,1500–1509
+HZ-16988,motif,motif/Ochsenkopf,Ochsenkopf
+HZ-16989,artist,artist/Zugeschrieben an: Hans Getzinger,Zugeschrieben an: Hans Getzinger
+HZ-16989,period,period/1500–1509,1500–1509
+HZ-16990r,other_face,HZ-16990v,HZ-16990
+HZ-16990r,artist,artist/Zugeschrieben an: Anton Pilgram,Zugeschrieben an: Anton Pilgram
+HZ-16990r,period,period/1500–1509,1500–1509
+HZ-16990r,motif,motif/P,P
+HZ-16990v,artist,artist/Zugeschrieben an: Anton Pilgram,Zugeschrieben an: Anton Pilgram
+HZ-16990v,period,period/1500–1509,1500–1509
+HZ-16990v,motif,motif/P,P
+HZ-16991r,other_face,HZ-16991v,HZ-16991
+HZ-16991r,period,period/1510–1519,1510–1519
+HZ-16991r,motif,motif/Anker,Anker
+HZ-16991r,meder,meder/54,54
+HZ-16991v,period,period/1510–1519,1510–1519
+HZ-16991v,motif,motif/Anker,Anker
+HZ-16991v,meder,meder/54,54
+HZ-16992r,other_face,HZ-16992v,HZ-16992
+HZ-16992r,period,period/1500–1509,1500–1509
+HZ-16992r,motif,motif/Bär,Bär
+HZ-16992r,meder,meder/27,27
+HZ-16992v,artist,artist/Zugeschrieben an: Gregor Hauser,Zugeschrieben an: Gregor Hauser
+HZ-16992v,period,period/1510–1519,1510–1519
+HZ-16992v,motif,motif/Bär,Bär
+HZ-16992v,meder,meder/27,27
+HZ-16993r,other_face,HZ-16993v,HZ-16993
+HZ-16993r,period,period/1520–1529,1520–1529
+HZ-16993r,motif,motif/Waage,Waage
+HZ-16993v,period,period/1520–1529,1520–1529
+HZ-16993v,motif,motif/Waage,Waage
+HZ-16994,period,period/1500–1509,1500–1509
+HZ-16994,motif,motif/Ochsenkopf,Ochsenkopf
+HZ-16994,meder,meder/11,11
+HZ-16995r,catalogue_link,HZ-16925,https://collection.kunstsammlungenakademie.at.zetcom.net/de/collection/item/17146/
+HZ-16995r,other_face,HZ-16995v,HZ-16995
+HZ-16995r,place,place/Pressburg,Pressburg
+HZ-16995r,building,"building/Pressburg, Dom","Pressburg, Dom"
+HZ-16995r,artist,artist/Zugeschrieben an: Laurenz Spenning,Zugeschrieben an: Laurenz Spenning
+HZ-16995r,period,period/1450–1459,1450–1459
+HZ-16995r,motif,motif/Waage,Waage
+HZ-16995v,motif,motif/Waage,Waage
+HZ-16996,period,period/1440–1449,1440–1449
+HZ-16996,motif,motif/Waage,Waage
+HZ-16997r,other_face,HZ-16997v,HZ-16997
+HZ-16997r,motif,motif/Dreiberg,Dreiberg
+HZ-16997r,meder,meder/3,3
+HZ-16997v,place,place/Prag,Prag
+HZ-16997v,building,"building/Prag, Veitsdom","Prag, Veitsdom"
+HZ-16997v,artist,artist/Wiener Dombauhütte,Wiener Dombauhütte
+HZ-16997v,period,period/1410–1419,1410–1419
+HZ-16997v,motif,motif/Dreiberg,Dreiberg
+HZ-16997v,meder,meder/3,3
+HZ-16998,place,place/Wien,Wien
+HZ-16998,building,"building/Wien, Stephansdom","Wien, Stephansdom"
+HZ-16998,artist,artist/Zugeschrieben an: Laurenz Spenning,Zugeschrieben an: Laurenz Spenning
+HZ-16998,period,period/1460–1469,1460–1469
+HZ-16998,motif,motif/Waage,Waage
+HZ-16998,meder,meder/43,43
+HZ-16999,place,place/Wien,Wien
+HZ-16999,building,"building/Wien, Stephansdom","Wien, Stephansdom"
+HZ-16999,period,period/1490–1499,1490–1499
+HZ-16999,motif,motif/Waage,Waage
+HZ-16999,meder,meder/43,43
+HZ-17000,artist,artist/Zugeschrieben an: Anton Pilgram,Zugeschrieben an: Anton Pilgram
+HZ-17000,period,period/1510–1519,1510–1519
+HZ-17000,motif,motif/Anker,Anker
+HZ-17001r,other_face,HZ-17001v,HZ-17001
+HZ-17001r,motif,motif/Fragment eines Kreises,Fragment eines Kreises
+HZ-17001v,motif,motif/Fragment eines Kreises,Fragment eines Kreises
+HZ-17002,period,period/1430–1439,1430–1439
+HZ-17002,motif,motif/Ochsenkopf,Ochsenkopf
+HZ-17003,motif,motif/Waage,Waage
+HZ-17004r,other_face,HZ-17004v,HZ-17004
+HZ-17004r,place,place/Wien,Wien
+HZ-17004r,building,"building/Wien, Stephansdom","Wien, Stephansdom"
+HZ-17004r,artist,artist/Zugeschrieben an: Laurenz Spenning,Zugeschrieben an: Laurenz Spenning
+HZ-17004r,period,period/1460–1469,1460–1469
+HZ-17004r,motif,motif/Waage,Waage
+HZ-17004r,meder,meder/46,46
+HZ-17004v,artist,artist/Zugeschrieben an: Laurenz Spenning,Zugeschrieben an: Laurenz Spenning
+HZ-17004v,period,period/1460–1469,1460–1469
+HZ-17004v,motif,motif/Waage,Waage
+HZ-17004v,meder,meder/46,46
+HZ-17005,period,period/1520–1529,1520–1529
+HZ-17005,motif,motif/Krone,Krone
+HZ-17005,meder,meder/8,8
+HZ-17006r,other_face,HZ-17006v,HZ-17006
+HZ-17006r,period,period/1490–1499,1490–1499
+HZ-17006r,motif,motif/Waage,Waage
+HZ-17006r,meder,meder/42,42
+HZ-17006v,period,period/1490–1499,1490–1499
+HZ-17006v,motif,motif/Waage,Waage
+HZ-17006v,meder,meder/42,42
+HZ-17007,period,period/1520–1529,1520–1529
+HZ-17007,motif,motif/Krone,Krone
+HZ-17008r,other_face,HZ-17008v,HZ-17008
+HZ-17008r,period,period/1470–1479,1470–1479
+HZ-17008r,motif,motif/Krone,Krone
+HZ-17008r,meder,meder/34,34
+HZ-17008v,period,period/1470–1479,1470–1479
+HZ-17008v,motif,motif/Krone,Krone
+HZ-17008v,meder,meder/34,34
+HZ-17009r,other_face,HZ-17009v,HZ-17009
+HZ-17009r,artist,artist/Wiener Dombauhütte,Wiener Dombauhütte
+HZ-17009r,period,period/1480–1489,1480–1489
+HZ-17009r,motif,motif/Ochsenkopf,Ochsenkopf
+HZ-17009r,meder,meder/12,12
+HZ-17009v,artist,artist/Zugeschrieben an: Anton Pilgram,Zugeschrieben an: Anton Pilgram
+HZ-17009v,motif,motif/Ochsenkopf,Ochsenkopf
+HZ-17009v,meder,meder/12,12
+HZ-17010r,other_face,HZ-17010v,HZ-17010
+HZ-17010r,period,period/1500–1509,1500–1509
+HZ-17010r,motif,motif/Waage,Waage
+HZ-17010v,period,period/1510–1519,1510–1519
+HZ-17010v,motif,motif/Waage,Waage
+HZ-17011,artist,artist/Zugeschrieben an: Anton Pilgram,Zugeschrieben an: Anton Pilgram
+HZ-17011,period,period/1510–1519,1510–1519
+HZ-17011,motif,motif/Anker,Anker
+HZ-17012r,other_face,HZ-17012v,HZ-17012
+HZ-17012r,period,period/1520–1529,1520–1529
+HZ-17012r,motif,motif/Bär,Bär
+HZ-17012r,meder,meder/26,26
+HZ-17012v,period,period/1500–1509,1500–1509
+HZ-17012v,motif,motif/Bär,Bär
+HZ-17012v,meder,meder/26,26
+HZ-17013r,other_face,HZ-17013v,HZ-17013
+HZ-17013r,period,period/1500–1509,1500–1509
+HZ-17013v,period,period/1500–1509,1500–1509
+HZ-17014,period,period/1490–1499,1490–1499
+HZ-17014,motif,motif/Ochsenkopf,Ochsenkopf
+HZ-17014,meder,meder/11,11
+HZ-17015r,other_face,HZ-17015v,HZ-17015
+HZ-17015r,artist,artist/Zugeschrieben an:  Wiener Dombauhütte,Zugeschrieben an:  Wiener Dombauhütte
+HZ-17015r,period,period/1510–1519,1510–1519
+HZ-17015r,motif,motif/Anker,Anker
+HZ-17015r,meder,meder/54,54
+HZ-17015v,period,period/1510–1519,1510–1519
+HZ-17015v,motif,motif/Anker,Anker
+HZ-17015v,meder,meder/54,54
+HZ-17016,place,place/Donnersmark,Donnersmark
+HZ-17016,building,"building/Donnersmark, Zápolyakapelle (Himmelfahrtskapelle)","Donnersmark, Zápolyakapelle (Himmelfahrtskapelle)"
+HZ-17016,artist,artist/Zugeschrieben an: Laurenz Spenning,Zugeschrieben an: Laurenz Spenning
+HZ-17016,period,period/1460–1469,1460–1469
+HZ-17016,motif,motif/Waage,Waage
+HZ-17017,motif,motif/Dreiberg,Dreiberg
+HZ-17017,meder,meder/5,5
+HZ-17018r,other_face,HZ-17018v,HZ-17018
+HZ-17018r,period,period/1470–1479,1470–1479
+HZ-17018r,motif,motif/Posthorn,Posthorn
+HZ-17018v,period,period/1470–1479,1470–1479
+HZ-17018v,motif,motif/Posthorn,Posthorn
+HZ-17019r,other_face,HZ-17019v,HZ-17019
+HZ-17019r,artist,artist/Zugeschrieben an: Laurenz Spenning,Zugeschrieben an: Laurenz Spenning
+HZ-17019r,period,period/1460–1469,1460–1469
+HZ-17019r,motif,motif/Glocke,Glocke
+HZ-17019v,place,place/Mödling,Mödling
+HZ-17019v,building,"building/Mödling, Othmarskirche","Mödling, Othmarskirche"
+HZ-17019v,artist,artist/Zugeschrieben an: Laurenz Spenning,Zugeschrieben an: Laurenz Spenning
+HZ-17019v,motif,motif/Glocke,Glocke
+HZ-17020r,other_face,HZ-17020v,HZ-17020
+HZ-17020r,place,place/Monzingen,Monzingen
+HZ-17020r,building,"building/Monzingen, Taufkapelle","Monzingen, Taufkapelle"
+HZ-17020r,artist,artist/Wiener Dombauhütte,Wiener Dombauhütte
+HZ-17020r,period,period/1510–1519,1510–1519
+HZ-17020r,motif,motif/Waage,Waage
+HZ-17020v,artist,artist/Zugeschrieben an: Laurenz Spenning,Zugeschrieben an: Laurenz Spenning
+HZ-17020v,period,period/1460–1469,1460–1469
+HZ-17020v,motif,motif/Waage,Waage
+HZ-17021,artist,artist/Schule von: Laurenz Spenning,Schule von: Laurenz Spenning
+HZ-17021,period,period/1460–1469,1460–1469
+HZ-17022,catalogue_link,HZ-16835v,https://collection.kunstsammlungenakademie.at.zetcom.net/de/collection/item/17188/
+HZ-17022,place,place/Donnersmark,Donnersmark
+HZ-17022,building,"building/Donnersmark, Pfarrkirche","Donnersmark, Pfarrkirche"
+HZ-17022,artist,artist/Laurenz Spenning,Laurenz Spenning
+HZ-17022,period,period/1450–1459,1450–1459
+HZ-17022,motif,motif/Waage,Waage
+HZ-17023,period,period/1490–1499,1490–1499
+HZ-17023,motif,motif/Anker,Anker
+HZ-17024r,other_face,HZ-17024v,HZ-17024
+HZ-17024r,place,place/Wien,Wien
+HZ-17024r,building,"building/Wien, Stephansdom","Wien, Stephansdom"
+HZ-17024r,artist,artist/Zugeschrieben an: Jörg Öchsl,Zugeschrieben an: Jörg Öchsl
+HZ-17024r,period,period/1450–1459,1450–1459
+HZ-17024r,motif,motif/Waage,Waage
+HZ-17024v,motif,motif/Waage,Waage
+HZ-17025,place,place/Emmersdorf an der Donau,Emmersdorf an der Donau
+HZ-17025,building,"building/Emmersdorf an der Donau, Pfarrkirche","Emmersdorf an der Donau, Pfarrkirche"
+HZ-17025,artist,artist/Zugeschrieben an: Laurenz Spenning,Zugeschrieben an: Laurenz Spenning
+HZ-17025,period,period/1450–1459,1450–1459
+HZ-17025,motif,motif/Glocke,Glocke
+HZ-17026,catalogue_link,HZ-16890r,https://collection.kunstsammlungenakademie.at.zetcom.net/de/collection/item/17193/
+HZ-17026,place,place/Wien,Wien
+HZ-17026,building,"building/Wien, Magdalenenkapelle","Wien, Magdalenenkapelle"
+HZ-17026,artist,artist/Laurenz Spenning,Laurenz Spenning
+HZ-17026,period,period/1460–1469,1460–1469
+HZ-17027r,catalogue_link,HZ-16914r,https://collection.kunstsammlungenakademie.at.zetcom.net/de/collection/item/17194/
+HZ-17027r,other_face,HZ-17027v,HZ-17027
+HZ-17027r,artist,artist/Zugeschrieben an: Laurenz Spenning,Zugeschrieben an: Laurenz Spenning
+HZ-17027r,period,period/1460–1469,1460–1469
+HZ-17027r,motif,motif/Glocke,Glocke
+HZ-17027v,artist,artist/Zugeschrieben an: Laurenz Spenning,Zugeschrieben an: Laurenz Spenning
+HZ-17027v,period,period/1430–1439,1430–1439
+HZ-17027v,motif,motif/Glocke,Glocke
+HZ-17028,place,place/Konstanz,Konstanz
+HZ-17028,building,"building/Konstanz, Münster","Konstanz, Münster"
+HZ-17028,period,period/1450–1459,1450–1459
+HZ-17028,motif,motif/P,P
+HZ-17029,catalogue_link,HZ-17052r,https://collection.kunstsammlungenakademie.at.zetcom.net/de/collection/item/17199/
+HZ-17029,catalogue_link,HZ-16890v,https://collection.kunstsammlungenakademie.at.zetcom.net/de/collection/item/17199/
+HZ-17029,place,place/Steyr,Steyr
+HZ-17029,building,"building/Steyr, Stadtpfarrkirche","Steyr, Stadtpfarrkirche"
+HZ-17029,period,period/1460–1469,1460–1469
+HZ-17029,motif,motif/Waage,Waage
+HZ-17029,meder,meder/42,42
+HZ-17030r,other_face,HZ-17030v,HZ-17030
+HZ-17030r,place,place/Wien,Wien
+HZ-17030r,building,"building/Wien, Stephansdom","Wien, Stephansdom"
+HZ-17030r,artist,artist/Zugeschrieben an: Laurenz Spenning,Zugeschrieben an: Laurenz Spenning
+HZ-17030r,period,period/1460–1469,1460–1469
+HZ-17030r,motif,motif/Waage,Waage
+HZ-17030r,meder,meder/43,43
+HZ-17030v,place,place/Wien,Wien
+HZ-17030v,building,"building/Wien, Stephansdom","Wien, Stephansdom"
+HZ-17030v,artist,artist/Zugeschrieben an: Laurenz Spenning,Zugeschrieben an: Laurenz Spenning
+HZ-17030v,period,period/1460–1469,1460–1469
+HZ-17030v,motif,motif/Waage,Waage
+HZ-17031r,other_face,HZ-17031v,HZ-17031
+HZ-17031r,period,period/1520–1529,1520–1529
+HZ-17031r,motif,motif/Bär,Bär
+HZ-17031v,motif,motif/Bär,Bär
+HZ-17032,artist,artist/Thomas Ender,Thomas Ender
+HZ-17032,period,period/1810–1819,1810–1819
+HZ-17032,motif,"motif/""F / 1812""","""F / 1812"""
+HZ-17033,catalogue_link,HZ-16920,https://collection.kunstsammlungenakademie.at.zetcom.net/de/collection/item/17205/
+HZ-17033,place,place/Gaming,Gaming
+HZ-17033,building,"building/Gaming, Kartause","Gaming, Kartause"
+HZ-17033,artist,artist/Zugeschrieben an: Laurenz Spenning,Zugeschrieben an: Laurenz Spenning
+HZ-17033,period,period/1450–1459,1450–1459
+HZ-17033,motif,motif/Waage,Waage
+HZ-17034r,other_face,HZ-17034v,HZ-17034
+HZ-17034r,artist,artist/Zugeschrieben an: Laurenz Spenning,Zugeschrieben an: Laurenz Spenning
+HZ-17034r,period,period/1460–1469,1460–1469
+HZ-17034r,motif,motif/Waage,Waage
+HZ-17034v,artist,artist/Laurenz Spenning,Laurenz Spenning
+HZ-17034v,period,period/1460–1469,1460–1469
+HZ-17034v,motif,motif/Waage,Waage
+HZ-17035,artist,artist/Zugeschrieben an: Laurenz Spenning,Zugeschrieben an: Laurenz Spenning
+HZ-17035,period,period/1470–1479,1470–1479
+HZ-17036r,other_face,HZ-17036v,HZ-17036
+HZ-17036r,artist,artist/Zugeschrieben an: Laurenz Spenning,Zugeschrieben an: Laurenz Spenning
+HZ-17036v,artist,artist/Zugeschrieben an: Hans Puchspaum,Zugeschrieben an: Hans Puchspaum
+HZ-17037r,other_face,HZ-17037v,HZ-17037
+HZ-17037r,place,place/Wien,Wien
+HZ-17037r,building,"building/Wien, Stephansdom","Wien, Stephansdom"
+HZ-17037r,artist,artist/Zugeschrieben an: Laurenz Spenning,Zugeschrieben an: Laurenz Spenning
+HZ-17037r,period,period/1460–1469,1460–1469
+HZ-17037v,place,place/Wien,Wien
+HZ-17037v,building,"building/Wien, Stephansdom","Wien, Stephansdom"
+HZ-17037v,artist,artist/Zugeschrieben an: Laurenz Spenning,Zugeschrieben an: Laurenz Spenning
+HZ-17037v,period,period/1460–1469,1460–1469
+HZ-17038r,other_face,HZ-17038v,HZ-17038
+HZ-17039,period,period/1500–1509,1500–1509
+HZ-17040r,other_face,HZ-17040v,HZ-17040
+HZ-17040r,artist,artist/Wiener Dombauhütte,Wiener Dombauhütte
+HZ-17040r,period,period/1500–1509,1500–1509
+HZ-17040v,artist,artist/Wiener Dombauhütte,Wiener Dombauhütte
+HZ-17041r,other_face,HZ-17041v,HZ-17041
+HZ-17041r,artist,artist/Schule von:  Wiener Dombauhütte,Schule von:  Wiener Dombauhütte
+HZ-17042,artist,artist/Zugeschrieben an: Laurenz Spenning,Zugeschrieben an: Laurenz Spenning
+HZ-17042,period,period/1460–1469,1460–1469
+HZ-17043,artist,artist/Zugeschrieben an: Laurenz Spenning,Zugeschrieben an: Laurenz Spenning
+HZ-17043,period,period/1460–1469,1460–1469
+HZ-17044r,other_face,HZ-17044v,HZ-17044
+HZ-17045r,other_face,HZ-17045v,HZ-17045
+HZ-17045r,artist,artist/Zugeschrieben an: Anton Pilgram,Zugeschrieben an: Anton Pilgram
+HZ-17045r,period,period/1500–1509,1500–1509
+HZ-17046r,catalogue_link,HZ-9707r,https://collection.kunstsammlungenakademie.at.zetcom.net/de/collection/item/17447/
+HZ-17046r,other_face,HZ-17046v,HZ-17046
+HZ-17046r,artist,artist/Zugeschrieben an: Hans Puchspaum,Zugeschrieben an: Hans Puchspaum
+HZ-17046v,artist,artist/Zugeschrieben an: Hans Puchspaum,Zugeschrieben an: Hans Puchspaum
+HZ-17047,period,period/1500–1509,1500–1509
+HZ-17048r,other_face,HZ-17048v,HZ-17048
+HZ-17049r,other_face,HZ-17049v,HZ-17049
+HZ-17049r,motif,motif/Anker,Anker
+HZ-17049r,meder,meder/56,56
+HZ-17049v,motif,motif/Anker,Anker
+HZ-17049v,meder,meder/56,56
+HZ-17050r,other_face,HZ-17050v,HZ-17050
+HZ-17050r,place,place/Wien (?),Wien (?)
+HZ-17050r,building,"building/Wien (?), Stephansdom","Wien (?), Stephansdom"
+HZ-17050r,artist,artist/Zugeschrieben an: Laurenz Spenning,Zugeschrieben an: Laurenz Spenning
+HZ-17050r,period,period/1450–1459,1450–1459
+HZ-17050r,motif,motif/Dreiberg,Dreiberg
+HZ-17050v,place,place/Perchtoldsdorf (?),Perchtoldsdorf (?)
+HZ-17050v,building,"building/Perchtoldsdorf (?), Pfarrkirche","Perchtoldsdorf (?), Pfarrkirche"
+HZ-17050v,period,period/1510–1519,1510–1519
+HZ-17050v,motif,motif/Dreiberg,Dreiberg
+HZ-17051,place,place/Wien,Wien
+HZ-17051,building,"building/Wien, Stephansdom","Wien, Stephansdom"
+HZ-17051,artist,artist/Zugeschrieben an: Laurenz Spenning,Zugeschrieben an: Laurenz Spenning
+HZ-17051,period,period/1460–1469,1460–1469
+HZ-17051,motif,motif/Waage,Waage
+HZ-17052r,catalogue_link,HZ-16890v,https://collection.kunstsammlungenakademie.at.zetcom.net/de/collection/item/17456/
+HZ-17052r,catalogue_link,HZ-17029,https://collection.kunstsammlungenakademie.at.zetcom.net/de/collection/item/17456/
+HZ-17052r,other_face,HZ-17052v,HZ-17052
+HZ-17052r,place,place/Steyr,Steyr
+HZ-17052r,building,"building/Steyr, Pfarrkirche","Steyr, Pfarrkirche"
+HZ-17052r,artist,artist/Zugeschrieben an: Laurenz Spenning,Zugeschrieben an: Laurenz Spenning
+HZ-17052r,period,period/1450–1459,1450–1459
+HZ-17052r,motif,motif/Waage,Waage
+HZ-17052r,meder,meder/40,40
+HZ-17052v,period,period/1480–1489,1480–1489
+HZ-17052v,motif,motif/Waage,Waage
+HZ-17052v,meder,meder/40,40
+HZ-17053r,catalogue_link,HZ-16883,https://collection.kunstsammlungenakademie.at.zetcom.net/de/collection/item/17458/
+HZ-17053r,other_face,HZ-17053v,HZ-17053
+HZ-17053r,place,place/Meisenheim,Meisenheim
+HZ-17053r,building,"building/Meisenheim, Schlosskirche","Meisenheim, Schlosskirche"
+HZ-17053r,period,period/1510–1519,1510–1519
+HZ-17053r,motif,motif/Anker,Anker
+HZ-17053r,meder,meder/54,54
+HZ-17053v,place,place/Wien,Wien
+HZ-17053v,building,"building/Wien, Stephansdom","Wien, Stephansdom"
+HZ-17053v,artist,artist/Zugeschrieben an: Anton Pilgram,Zugeschrieben an: Anton Pilgram
+HZ-17053v,period,period/1510–1519,1510–1519
+HZ-17053v,motif,motif/Anker,Anker
+HZ-17053v,meder,meder/54,54
+HZ-17054,artist,artist/Thomas Ender,Thomas Ender
+HZ-17054,period,period/1810–1819,1810–1819
+HZ-17054,motif,"motif/Löwe mit Pfeile, Speer und Sockel ""VRYHEIT"" im Doppelkre","Löwe mit Pfeile, Speer und Sockel ""VRYHEIT"" im Doppelkre"
+HZ-17055,place,place/Konstanz,Konstanz
+HZ-17055,building,"building/Konstanz, Münster","Konstanz, Münster"
+HZ-17055,period,period/1450–1459,1450–1459
+HZ-17055,motif,motif/P,P
+HZ-17056,artist,artist/Zugeschrieben an: Laurenz Spenning,Zugeschrieben an: Laurenz Spenning
+HZ-17056,period,period/1460–1469,1460–1469
+HZ-17057r,catalogue_link,HZ-16887v,https://collection.kunstsammlungenakademie.at.zetcom.net/de/collection/item/17462/
+HZ-17057r,other_face,HZ-17057v,HZ-17057
+HZ-17057r,artist,artist/Schule von:  Wiener Dombauhütte,Schule von:  Wiener Dombauhütte
+HZ-17057r,period,period/1520–1529,1520–1529
+HZ-17057r,motif,motif/Waage,Waage
+HZ-17057r,meder,meder/44,44
+HZ-17057v,period,period/1520–1529,1520–1529
+HZ-17057v,motif,motif/Waage,Waage
+HZ-17057v,meder,meder/44,44
+HZ-17058,artist,artist/Gregor Hauser,Gregor Hauser
+HZ-17058,period,period/1510–1519,1510–1519
+HZ-17058,motif,motif/Anker,Anker
+HZ-17058,meder,meder/54,54
+HZ-17059r,other_face,HZ-17059v,HZ-17059
+HZ-17059r,artist,artist/Zugeschrieben an: Laurenz Spenning,Zugeschrieben an: Laurenz Spenning
+HZ-17059r,period,period/1460–1469,1460–1469
+HZ-17060r,other_face,HZ-17060v,HZ-17060
+HZ-17061,place,place/Wien,Wien
+HZ-17061,building,"building/Wien, Stephansdom","Wien, Stephansdom"
+HZ-17061,artist,artist/Zugeschrieben an: Laurenz Spenning,Zugeschrieben an: Laurenz Spenning
+HZ-17061,period,period/1460–1469,1460–1469
+HZ-17062,period,period/1510–1519,1510–1519
+HZ-17063r,other_face,HZ-17063v,HZ-17063
+HZ-17063r,place,place/Krems,Krems
+HZ-17063r,building,"building/Krems, Piaristenkirche","Krems, Piaristenkirche"
+HZ-17063r,artist,artist/Zugeschrieben an: Laurenz Spenning,Zugeschrieben an: Laurenz Spenning
+HZ-17063r,period,period/1450–1459,1450–1459
+HZ-17063r,motif,motif/Kopf eines Mannes mit krausen Haar,Kopf eines Mannes mit krausen Haar
+HZ-17063r,meder,meder/1,1
+HZ-17063v,motif,motif/Kopf eines Mannes mit krausen Haaren,Kopf eines Mannes mit krausen Haaren
+HZ-17063v,meder,meder/1,1
+HZ-17065r,other_face,HZ-17065v,HZ-17065
+HZ-17065r,artist,artist/Zugeschrieben an: Anton Pilgram,Zugeschrieben an: Anton Pilgram
+HZ-17065v,artist,artist/Zugeschrieben an: Benedikt Ried,Zugeschrieben an: Benedikt Ried
+HZ-17065v,period,period/1500–1509,1500–1509
+HZ-17066,place,place/München,München
+HZ-17066,building,"building/München, Frauenkirche","München, Frauenkirche"
+HZ-17066,motif,motif/Ochsenkopf,Ochsenkopf
+HZ-17067,period,period/1500–1509,1500–1509
+HZ-17068r,catalogue_link,HZ-16883,https://collection.kunstsammlungenakademie.at.zetcom.net/de/collection/item/17478/
+HZ-17068r,other_face,HZ-17068v,HZ-17068
+HZ-17068r,place,place/Meisenheim,Meisenheim
+HZ-17068r,building,"building/Meisenheim, Schlosskirche","Meisenheim, Schlosskirche"
+HZ-17068r,period,period/1510–1519,1510–1519
+HZ-17068v,place,place/Meisenheim,Meisenheim
+HZ-17068v,building,"building/Meisenheim, Schlosskirche","Meisenheim, Schlosskirche"
+HZ-17068v,period,period/1510–1519,1510–1519
+HZ-17069,period,period/1500–1509,1500–1509
+HZ-17070,artist,artist/Thomas Ender,Thomas Ender
+HZ-17070,period,period/1810–1819,1810–1819
+HZ-17070,motif,"motif/""C & I Honig""","""C & I Honig"""
+HZ-17071,artist,artist/Zugeschrieben an: Laurenz Spenning,Zugeschrieben an: Laurenz Spenning
+HZ-17071,period,period/1460–1469,1460–1469
+HZ-17071,motif,motif/Ochsenkopf,Ochsenkopf
+HZ-17074r,other_face,HZ-17074v,HZ-17074
+HZ-17074r,period,period/1490–1499,1490–1499
+HZ-17074r,motif,motif/Ochsenkopf,Ochsenkopf
+HZ-17074r,meder,meder/17,17
+HZ-17074v,period,period/1490–1499,1490–1499
+HZ-17074v,motif,motif/Ochsenkopf,Ochsenkopf
+HZ-17074v,meder,meder/17,17
+HZ-17075r,other_face,HZ-17075v,HZ-17075
+HZ-17075r,artist,artist/Zugeschrieben an: Jörg Öchsl,Zugeschrieben an: Jörg Öchsl
+HZ-17075r,period,period/1510–1519,1510–1519
+HZ-17075r,motif,motif/Anker,Anker
+HZ-17075r,meder,meder/54,54
+HZ-17075v,period,period/1510–1519,1510–1519
+HZ-17075v,motif,motif/Anker,Anker
+HZ-17075v,meder,meder/54,54
+HZ-17076,period,period/1500–1509,1500–1509
+HZ-17077,period,period/1500–1509,1500–1509
+HZ-17078,period,period/1460–1469,1460–1469
+HZ-17078,motif,motif/Waage,Waage
+HZ-17079,period,period/1520–1529,1520–1529
+HZ-17079,motif,motif/Anker,Anker
+HZ-17079,meder,meder/4,4
+HZ-17080,motif,motif/Waage,Waage
+HZ-17080,meder,meder/46,46
+HZ-17081,place,place/Wien,Wien
+HZ-17081,building,"building/Wien, Spinnerin am Kreuz","Wien, Spinnerin am Kreuz"
+HZ-17081,artist,artist/Zugeschrieben an: Laurenz Spenning,Zugeschrieben an: Laurenz Spenning
+HZ-17081,period,period/1450–1459,1450–1459
+HZ-17081,motif,motif/Waage,Waage
+HZ-17082,period,period/1500–1509,1500–1509
+HZ-17082,motif,motif/Waage,Waage
+HZ-17082,meder,meder/44,44
+HZ-17084r,other_face,HZ-17084v,HZ-17084
+HZ-17084r,artist,artist/Zugeschrieben an: Anton Pilgram,Zugeschrieben an: Anton Pilgram
+HZ-17084r,period,period/1510–1519,1510–1519
+HZ-17084r,motif,motif/Waage,Waage
+HZ-17084r,meder,meder/42,42
+HZ-17084v,artist,artist/Zugeschrieben an:  Wiener Dombauhütte,Zugeschrieben an:  Wiener Dombauhütte
+HZ-17084v,period,period/1470–1479,1470–1479
+HZ-17084v,motif,motif/Waage,Waage
+HZ-17084v,meder,meder/42,42
+HZ-17086,period,period/1500–1509,1500–1509
+HZ-17087r,other_face,HZ-17087v,HZ-17087
+HZ-17087r,period,period/1470–1479,1470–1479
+HZ-17088,period,period/1510–1519,1510–1519
+HZ-17089r,other_face,HZ-17089v,HZ-17089
+HZ-17089r,period,period/1510–1519,1510–1519
+HZ-17089v,period,period/1510–1519,1510–1519
+HZ-17091,period,period/1500–1509,1500–1509
+HZ-17091,motif,motif/Waage,Waage
+HZ-17091,meder,meder/45,45
+HZ-17092,period,period/1500–1509,1500–1509
+HZ-17092,motif,motif/Waage,Waage
+HZ-17092,meder,meder/42,42
+HZ-17093r,other_face,HZ-17093v,HZ-17093
+HZ-17093r,period,period/1440–1449,1440–1449
+HZ-17093r,motif,motif/laufender Ochse,laufender Ochse
+HZ-17093r,meder,meder/24,24
+HZ-17093v,period,period/1440–1449,1440–1449
+HZ-17093v,motif,motif/laufender Ochse,laufender Ochse
+HZ-17093v,meder,meder/24,24
+HZ-17094,period,period/1480–1489,1480–1489
+HZ-17094,motif,motif/Waage,Waage
+HZ-17094,meder,meder/42,42
+HZ-17095,period,period/1490–1499,1490–1499
+HZ-17095,motif,motif/Waage,Waage
+HZ-17095,meder,meder/47,47
+HZ-17096r,other_face,HZ-17096v,HZ-17096
+HZ-17096v,place,place/Esslingen,Esslingen
+HZ-17096v,building,"building/Esslingen, Frauenkirche","Esslingen, Frauenkirche"
+HZ-17262,place,place/Nürnberg,Nürnberg
+HZ-17262,building,"building/Nürnberg, Sebalduskirche","Nürnberg, Sebalduskirche"
+HZ-17262,artist,artist/Peter Vischer,Peter Vischer
+HZ-17262,period,period/1480–1489,1480–1489
+HZ-35043,artist,artist/Wiener Dombauhütte,Wiener Dombauhütte
+HZ-35043,period,period/1500–1509,1500–1509
+HZ-9707r,catalogue_link,HZ-17046r,https://collection.kunstsammlungenakademie.at.zetcom.net/de/collection/item/14011/
+HZ-9707r,other_face,HZ-9707v,HZ-9707
+HZ-9707r,period,period/1460–1469,1460–1469
+HZ-9707v,place,place/Schwallenbach,Schwallenbach
+HZ-9707v,building,"building/Schwallenbach, Filialkirche","Schwallenbach, Filialkirche"
+HZ-9707v,artist,artist/Laurenz Spenning,Laurenz Spenning
+HZ-9707v,period,period/1460–1469,1460–1469
+HZ-16906r,scheme_hypothesis,HZ-16915r,"24 internal nodes, protocol/survey.json"
+HZ-16906r,scheme_hypothesis,HZ-16955r,"24 internal nodes, protocol/survey.json"
+HZ-16955r,scheme_hypothesis,HZ-16915r,"24 internal nodes, protocol/survey.json"

@@ -1,0 +1,29 @@
+{
+ "fields": {
+  "Titel": "Aufriss, Taufstein",
+  "Datierung": "Entwurf: 1485",
+  "Material / Technik": "Reißfeder; Zirkel; Tinte in Braun; Blindrillen",
+  "Trägermaterial": "Papier",
+  "Maße": "Objektmaß: 304 x 344 mm",
+  "Inventarnummer": "HZ-16887v",
+  "Gattung": "Handzeichnung",
+  "Sammlungsbereich": "Kupferstichkabinett",
+  "Wasserzeichen": "gotisches P (Quelle: L.Meder WZ 59; Piccard, IV, Buchstabe P: IX, 585: Elsaß, Nürnberg 1485), (Mitte links)",
+  "Provenienz": "Legat Franz Jäger, 1839"
+ },
+ "captions": [
+  "CC BY 4.0"
+ ],
+ "media": [
+  "https://collection.kunstsammlungenakademie.at.zetcom.net/multimedia/4/multimedia-119194.large.jpg",
+  "https://collection.kunstsammlungenakademie.at.zetcom.net/multimedia/4/multimedia-112714.small.jpg",
+  "https://collection.kunstsammlungenakademie.at.zetcom.net/multimedia/9/multimedia-112959.small.jpg"
+ ],
+ "related": [
+  "https://collection.kunstsammlungenakademie.at.zetcom.net/de/collection/item/17128/",
+  "https://collection.kunstsammlungenakademie.at.zetcom.net/de/collection/item/17462/"
+ ],
+ "source": "https://collection.kunstsammlungenakademie.at.zetcom.net/de/collection/item/16654/",
+ "fetched": "2026-12-29T04:25:46.596343+00:00",
+ "html_sha256": "bbe594cfc55947a67d358d9daca65aef6506d882e1a0dbd4d7e00875eeb1e12e"
+}

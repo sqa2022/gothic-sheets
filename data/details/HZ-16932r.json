@@ -1,0 +1,32 @@
+{
+ "fields": {
+  "Titel": "Wien, Stephansdom, Grundriss, Nordturm, Barbarakapelle",
+  "Datierung": "Kopie: Anfang 16. Jahrhundert",
+  "Material / Technik": "Reißfeder; Zirkel; Tinte in Braun; Blindrillen",
+  "Trägermaterial": "Papier",
+  "Maße": "Objektmaß: 305 x 423 mm",
+  "Inventarnummer": "HZ-16932r",
+  "Gattung": "Handzeichnung",
+  "Sammlungsbereich": "Kupferstichkabinett",
+  "Ort": "Dargestellter Ort: Innere Stadt",
+  "Beschriftung / Signatur": "Nummerierung: \"16932\" (recto, oben Mitte)",
+  "Stempel": "Sammlungsstempel Akademie Wien (Quelle: Lugt (L.1627)), (recto, Mitte links)",
+  "Wasserzeichen": "Waage in Kreis mit runden Schalen und Stern (Quelle: L.Meder WZ 44; Piccard, V, Waage: VI, 44: Wien, 1528), (Mitte)",
+  "Provenienz": "Legat Franz Jäger, 1839"
+ },
+ "captions": [
+  "CC BY 4.0"
+ ],
+ "media": [
+  "https://collection.kunstsammlungenakademie.at.zetcom.net/multimedia/6/multimedia-119286.large.jpg",
+  "https://collection.kunstsammlungenakademie.at.zetcom.net/multimedia/5/multimedia-111175.small.jpg",
+  "https://collection.kunstsammlungenakademie.at.zetcom.net/multimedia/8/multimedia-113318.small.jpg"
+ ],
+ "related": [
+  "https://collection.kunstsammlungenakademie.at.zetcom.net/de/collection/item/16568/",
+  "https://collection.kunstsammlungenakademie.at.zetcom.net/de/collection/item/17069/"
+ ],
+ "source": "https://collection.kunstsammlungenakademie.at.zetcom.net/de/collection/item/16770/",
+ "fetched": "2026-12-29T04:26:56.519292+00:00",
+ "html_sha256": "96e3ad4dafd9613fe22dbafe8e07be308b0cb414e23fc4f9478e6f1e50a8b5b2"
+}

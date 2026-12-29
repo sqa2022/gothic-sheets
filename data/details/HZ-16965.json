@@ -1,0 +1,29 @@
+{
+ "fields": {
+  "Titel": "Grundriss, rechteckiger Raum, Sterngewölbe",
+  "Datierung": "Kopie: unbekannt Entwurf: um 1481",
+  "Material / Technik": "Reißfeder; Zirkel; Tinte in Schwarz; Blindrillen",
+  "Trägermaterial": "Papier",
+  "Maße": "Objektmaß: 423 x 430 mm",
+  "Inventarnummer": "HZ-16965",
+  "Gattung": "Handzeichnung",
+  "Sammlungsbereich": "Kupferstichkabinett",
+  "Beschriftung / Signatur": "Nummerierung: \"16965\" (recto, oben Mitte)",
+  "Stempel": "Sammlungsstempel Akademie Wien (Quelle: Lugt (L.1627)), (recto, unten rechts)",
+  "Wasserzeichen": "Leiter im Kreis mit Stern (Quelle: L.Meder WZ 49), (Mitte rechts)",
+  "Provenienz": "Legat Franz Jäger, 1839"
+ },
+ "captions": [
+  "CC BY 4.0"
+ ],
+ "media": [
+  "https://collection.kunstsammlungenakademie.at.zetcom.net/multimedia/6/multimedia-113316.large.jpg",
+  "https://collection.kunstsammlungenakademie.at.zetcom.net/multimedia/3/multimedia-113033.small.jpg"
+ ],
+ "related": [
+  "https://collection.kunstsammlungenakademie.at.zetcom.net/de/collection/item/16669/"
+ ],
+ "source": "https://collection.kunstsammlungenakademie.at.zetcom.net/de/collection/item/17049/",
+ "fetched": "2026-12-29T04:27:47.529010+00:00",
+ "html_sha256": "59f6ca7dbebc88bc64aef0fb6deda69e5d1e06bc5c408bc7998f43fcffec3e36"
+}

@@ -1,0 +1,30 @@
+{
+ "fields": {
+  "Titel": "Grundriss, Polygonchor",
+  "Datierung": "Entwurf: um 1456",
+  "Material / Technik": "Reißfeder; Zirkel; Tinte in Schwarz; Blindrillen",
+  "Trägermaterial": "Papier",
+  "Maße": "Objektmaß: 404 x 585 mm",
+  "Inventarnummer": "HZ-16914r",
+  "Gattung": "Handzeichnung",
+  "Sammlungsbereich": "Kupferstichkabinett",
+  "Ort": "Herstellungsort: Frankfurt am Main",
+  "Beschriftung / Signatur": "Nummerierung: \"16914\" (recto, oben Mitte)",
+  "Stempel": "Sammlungsstempel Akademie Wien (Quelle: Lugt (L.1627)), (recto, unten rechts)",
+  "Wasserzeichen": "Waage mit eckigen Schalen (Quelle: L.Meder WZ 43), (Mitte rechts)",
+  "Provenienz": "Legat Franz Jäger, 1839"
+ },
+ "captions": [
+  "CC BY 4.0"
+ ],
+ "media": [
+  "https://collection.kunstsammlungenakademie.at.zetcom.net/multimedia/8/multimedia-113038.large.jpg",
+  "https://collection.kunstsammlungenakademie.at.zetcom.net/multimedia/7/multimedia-111197.small.jpg"
+ ],
+ "related": [
+  "https://collection.kunstsammlungenakademie.at.zetcom.net/de/collection/item/17194/"
+ ],
+ "source": "https://collection.kunstsammlungenakademie.at.zetcom.net/de/collection/item/16739/",
+ "fetched": "2026-12-29T04:26:29.293812+00:00",
+ "html_sha256": "5a1c9ae945dffcd000d7d13c63e6092d605e333cd24df3232e61d6757cf2b2ca"
+}

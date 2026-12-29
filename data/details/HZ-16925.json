@@ -1,0 +1,30 @@
+{
+ "fields": {
+  "Titel": "Pressburg, Dom, Grundriss, Langhaus",
+  "Datierung": "Entwurf: um 1455",
+  "Material / Technik": "Reißfeder; Feder; Tinte in Schwarz; Blindrillen",
+  "Trägermaterial": "Papier",
+  "Maße": "Objektmaß: 409 x 544 mm",
+  "Inventarnummer": "HZ-16925",
+  "Gattung": "Handzeichnung",
+  "Sammlungsbereich": "Kupferstichkabinett",
+  "Ort": "Dargestellter Ort: Bratislava",
+  "Beschriftung / Signatur": "Nummerierung: \"16925\" (recto, oben Mitte)",
+  "Stempel": "Sammlungsstempel Akademie Wien (Quelle: Lugt (L.1627)), (recto, unten rechts)",
+  "Wasserzeichen": "Waage mit eckigen Schalen ohne Kreis, (Mitte rechts)",
+  "Provenienz": "Legat Franz Jäger, 1839"
+ },
+ "captions": [
+  "CC BY 4.0"
+ ],
+ "media": [
+  "https://collection.kunstsammlungenakademie.at.zetcom.net/multimedia/0/multimedia-113300.large.jpg",
+  "https://collection.kunstsammlungenakademie.at.zetcom.net/multimedia/8/multimedia-113328.small.jpg"
+ ],
+ "related": [
+  "https://collection.kunstsammlungenakademie.at.zetcom.net/de/collection/item/17146/"
+ ],
+ "source": "https://collection.kunstsammlungenakademie.at.zetcom.net/de/collection/item/16761/",
+ "fetched": "2026-12-29T04:26:46.311788+00:00",
+ "html_sha256": "b4117b54cda875e711206f5d679d547bc86fa2fefe2c0a5d9d897d253de4d9db"
+}

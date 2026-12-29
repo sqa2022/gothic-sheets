@@ -1,0 +1,32 @@
+{
+ "fields": {
+  "Titel": "Steyr, Stadtpfarrkirche, Grundriss, Chor",
+  "Datierung": "Entwurf: um 1465",
+  "Material / Technik": "Reißfeder; Zirkel; Tinte in Schwarz; Blindrillen",
+  "Trägermaterial": "Papier",
+  "Maße": "Objektmaß: 437 x 696 mm",
+  "Inventarnummer": "HZ-17029",
+  "Gattung": "Handzeichnung",
+  "Sammlungsbereich": "Kupferstichkabinett",
+  "Ort": "Dargestellter Ort: Steyr",
+  "Beschriftung / Signatur": "Nummerierung: \"17029\" (recto, oben Mitte)",
+  "Stempel": "Sammlungsstempel Akademie Wien (Quelle: Lugt (L.1627)), (recto, oben rechts)",
+  "Wasserzeichen": "Waage im Kreis mit eckigen Schalen (Quelle: L.Meder WZ 42; Piccard, VI, 420: Graz, 1469/70), (oben rechts)",
+  "Provenienz": "Legat Franz Jäger, 1839"
+ },
+ "captions": [
+  "CC BY 4.0"
+ ],
+ "media": [
+  "https://collection.kunstsammlungenakademie.at.zetcom.net/multimedia/1/multimedia-113341.large.jpg",
+  "https://collection.kunstsammlungenakademie.at.zetcom.net/multimedia/8/multimedia-111208.small.jpg",
+  "https://collection.kunstsammlungenakademie.at.zetcom.net/multimedia/9/multimedia-111189.small.jpg"
+ ],
+ "related": [
+  "https://collection.kunstsammlungenakademie.at.zetcom.net/de/collection/item/17456/",
+  "https://collection.kunstsammlungenakademie.at.zetcom.net/de/collection/item/16658/"
+ ],
+ "source": "https://collection.kunstsammlungenakademie.at.zetcom.net/de/collection/item/17199/",
+ "fetched": "2026-12-29T04:29:27.933407+00:00",
+ "html_sha256": "1621a7a3f6759156ef2ae227023b44a02d9f6a3ffb9793622d3e623961f72e08"
+}

@@ -1,0 +1,182 @@
+[
+ {
+  "split": "test",
+  "model": "reflected",
+  "n": 100,
+  "available": 100,
+  "top1": 99,
+  "top5": 100,
+  "both": 99,
+  "mrr": 0.9933,
+  "interval": [
+   0.9455,
+   0.9982
+  ],
+  "accepted": 97
+ },
+ {
+  "split": "test",
+  "model": "texture",
+  "n": 100,
+  "available": 100,
+  "top1": 100,
+  "top5": 100,
+  "both": 100,
+  "mrr": 1.0,
+  "interval": [
+   0.963,
+   1.0
+  ],
+  "accepted": null
+ },
+ {
+  "split": "test",
+  "model": "no_reflection",
+  "n": 100,
+  "available": 100,
+  "top1": 41,
+  "top5": 63,
+  "both": 36,
+  "mrr": 0.5167,
+  "interval": [
+   0.3187,
+   0.508
+  ],
+  "accepted": null
+ },
+ {
+  "split": "test",
+  "model": "photo_shape",
+  "n": 100,
+  "available": 100,
+  "top1": 8,
+  "top5": 37,
+  "both": 6,
+  "mrr": 0.2287,
+  "interval": [
+   0.0411,
+   0.15
+  ],
+  "accepted": null
+ },
+ {
+  "split": "test",
+  "model": "object_shape",
+  "n": 100,
+  "available": 100,
+  "top1": 98,
+  "top5": 99,
+  "both": 98,
+  "mrr": 0.9851,
+  "interval": [
+   0.93,
+   0.9945
+  ],
+  "accepted": null
+ },
+ {
+  "split": "test",
+  "model": "object_mm",
+  "n": 100,
+  "available": 100,
+  "top1": 98,
+  "top5": 99,
+  "both": 98,
+  "mrr": 0.9858,
+  "interval": [
+   0.93,
+   0.9945
+  ],
+  "accepted": null
+ },
+ {
+  "split": "development",
+  "model": "reflected",
+  "n": 39,
+  "available": 39,
+  "top1": 37,
+  "top5": 39,
+  "both": 37,
+  "mrr": 0.9744,
+  "interval": [
+   0.8311,
+   0.9858
+  ],
+  "accepted": 35
+ },
+ {
+  "split": "development",
+  "model": "texture",
+  "n": 39,
+  "available": 39,
+  "top1": 37,
+  "top5": 39,
+  "both": 37,
+  "mrr": 0.9744,
+  "interval": [
+   0.8311,
+   0.9858
+  ],
+  "accepted": null
+ },
+ {
+  "split": "development",
+  "model": "no_reflection",
+  "n": 39,
+  "available": 39,
+  "top1": 11,
+  "top5": 22,
+  "both": 11,
+  "mrr": 0.4204,
+  "interval": [
+   0.1654,
+   0.4378
+  ],
+  "accepted": null
+ },
+ {
+  "split": "development",
+  "model": "photo_shape",
+  "n": 39,
+  "available": 39,
+  "top1": 1,
+  "top5": 16,
+  "both": 1,
+  "mrr": 0.2066,
+  "interval": [
+   0.0045,
+   0.1318
+  ],
+  "accepted": null
+ },
+ {
+  "split": "development",
+  "model": "object_shape",
+  "n": 39,
+  "available": 39,
+  "top1": 29,
+  "top5": 33,
+  "both": 29,
+  "mrr": 0.8011,
+  "interval": [
+   0.5892,
+   0.8543
+  ],
+  "accepted": null
+ },
+ {
+  "split": "development",
+  "model": "object_mm",
+  "n": 39,
+  "available": 39,
+  "top1": 32,
+  "top5": 37,
+  "both": 32,
+  "mrr": 0.8741,
+  "interval": [
+   0.6733,
+   0.9102
+  ],
+  "accepted": null
+ }
+]

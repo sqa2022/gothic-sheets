@@ -1,0 +1,25 @@
+{
+ "fields": {
+  "Titel": "Grundriss und Schema, Gewölbefiguration",
+  "Datierung": "Entwurf: Erstes Viertel 16. Jahrhundert",
+  "Material / Technik": "Reißfeder; Zirkel; Tinte in Braun; Blindrillen",
+  "Trägermaterial": "Papier",
+  "Maße": "Objektmaß: 301 x 391 mm",
+  "Inventarnummer": "HZ-17001r",
+  "Gattung": "Handzeichnung",
+  "Sammlungsbereich": "Kupferstichkabinett",
+  "Beschriftung / Signatur": "Nummerierung: \"17001\" (recto, oben Mitte) Nummerierung: Reste einer alten Inventarnummer (recto, oben Mitte)",
+  "Wasserzeichen": "Fragment eines Kreises, (Mitte rechts)",
+  "Provenienz": "Legat Franz Jäger, 1839"
+ },
+ "captions": [
+  "CC BY 4.0"
+ ],
+ "media": [
+  "https://collection.kunstsammlungenakademie.at.zetcom.net/multimedia/9/multimedia-112729.large.jpg"
+ ],
+ "related": [],
+ "source": "https://collection.kunstsammlungenakademie.at.zetcom.net/de/collection/item/17155/",
+ "fetched": "2026-12-29T04:28:40.880631+00:00",
+ "html_sha256": "7439c70ef8ca05906949f9a6b4e254a5d65d9e9a9a4e8bfad9da4268ac5d1c12"
+}

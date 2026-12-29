@@ -1,0 +1,30 @@
+{
+ "fields": {
+  "Titel": "Aufriss, Taufstein",
+  "Datierung": "Entwurf: um 1528",
+  "Material / Technik": "Reißfeder; Zirkel; Tinte in Braun; Blindrillen",
+  "Trägermaterial": "Papier",
+  "Maße": "Objektmaß: 172 x 186 mm",
+  "Inventarnummer": "HZ-17057r",
+  "Gattung": "Handzeichnung",
+  "Sammlungsbereich": "Kupferstichkabinett",
+  "Ort": "Herstellungsort: Wien",
+  "Beschriftung / Signatur": "Nummerierung: \"17057\" (recto, oben Mitte)",
+  "Stempel": "Sammlungsstempel Akademie Wien (Quelle: Lugt (L.1627)), (recto, Mitte rechts)",
+  "Wasserzeichen": "Waage im Kreis mit runden Schalen und Stern (Quelle: L.Meder WZ 44; Piccard: Waage, VI, 44: Wien, 1528), (oben Mitte)",
+  "Provenienz": "Legat Franz Jäger, 1839"
+ },
+ "captions": [
+  "CC BY 4.0"
+ ],
+ "media": [
+  "https://collection.kunstsammlungenakademie.at.zetcom.net/multimedia/9/multimedia-112959.large.jpg",
+  "https://collection.kunstsammlungenakademie.at.zetcom.net/multimedia/4/multimedia-119194.small.jpg"
+ ],
+ "related": [
+  "https://collection.kunstsammlungenakademie.at.zetcom.net/de/collection/item/16654/"
+ ],
+ "source": "https://collection.kunstsammlungenakademie.at.zetcom.net/de/collection/item/17462/",
+ "fetched": "2026-12-29T04:30:14.234567+00:00",
+ "html_sha256": "adbac6760ad11d13d6067ccc3bd12b47b9dab1495cdcf5f925dfcbf6e152f56b"
+}

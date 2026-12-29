@@ -1,0 +1,34 @@
+{
+ "fields": {
+  "Titel": "Aufriss, Vier Maßwerkzeichnungen",
+  "Datierung": "Entwurf: um 1465",
+  "Material / Technik": "Reißfeder; Zirkel; Tinte in Schwarz; Blindrillen",
+  "Trägermaterial": "Papier",
+  "Maße": "Objektmaß: 230 x 300 mm",
+  "Inventarnummer": "HZ-17056",
+  "Gattung": "Handzeichnung",
+  "Sammlungsbereich": "Kupferstichkabinett",
+  "Beschriftung / Signatur": "Nummerierung: \"17056\" (recto, oben rechts)",
+  "Stempel": "Sammlungsstempel Akademie Wien (Quelle: Lugt (L.1627)), (recto, Mitte)",
+  "Wasserzeichen": "nicht vorhanden",
+  "Provenienz": "Legat Franz Jäger, 1839"
+ },
+ "captions": [
+  "CC BY 4.0",
+  "CC BY 4.0",
+  "CC BY 4.0",
+  "CC BY 4.0"
+ ],
+ "media": [
+  "https://collection.kunstsammlungenakademie.at.zetcom.net/multimedia/8/multimedia-112958.large.jpg",
+  "https://collection.kunstsammlungenakademie.at.zetcom.net/multimedia/7/multimedia-112957.large.jpg",
+  "https://collection.kunstsammlungenakademie.at.zetcom.net/multimedia/8/multimedia-112958.large.jpg",
+  "https://collection.kunstsammlungenakademie.at.zetcom.net/multimedia/7/multimedia-112957.large.jpg",
+  "https://collection.kunstsammlungenakademie.at.zetcom.net/multimedia/7/multimedia-112957.small.jpg",
+  "https://collection.kunstsammlungenakademie.at.zetcom.net/multimedia/8/multimedia-112958.small.jpg"
+ ],
+ "related": [],
+ "source": "https://collection.kunstsammlungenakademie.at.zetcom.net/de/collection/item/17461/",
+ "fetched": "2026-12-29T04:30:13.947874+00:00",
+ "html_sha256": "f5584f6286085c8b81c6f18268620675e013fb1dbc940fd6c83656267e5aca8b"
+}

@@ -1,0 +1,30 @@
+{
+ "fields": {
+  "Titel": "Meisenheim, Schlosskirche, Fürstenkapelle, Grundriss mit Gewölbefiguration",
+  "Datierung": "Kopie: um 1515 Entwurf: um 1505",
+  "Material / Technik": "Reißfeder; Zirkel; Tinte in Braun; Blindrillen",
+  "Trägermaterial": "Papier",
+  "Maße": "Objektmaß: 215 x 310 mm",
+  "Inventarnummer": "HZ-17053r",
+  "Gattung": "Handzeichnung",
+  "Sammlungsbereich": "Kupferstichkabinett",
+  "Ort": "Dargestellter Ort: Meisenheim",
+  "Beschriftung / Signatur": "Nummerierung: \"17053\" (recto, oben Mitte)",
+  "Stempel": "Sammlungsstempel Akademie Wien (Quelle: Lugt (L.1627)), (recto, oben links)",
+  "Wasserzeichen": "Anker mit großem Stern im Kreis (Quelle: L.Meder WZ 54; Piccard, VI, Anker, V, 215: um 1515), (unten Mitte)",
+  "Provenienz": "Legat Franz Jäger, 1839"
+ },
+ "captions": [
+  "CC BY 4.0"
+ ],
+ "media": [
+  "https://collection.kunstsammlungenakademie.at.zetcom.net/multimedia/5/multimedia-112955.large.jpg",
+  "https://collection.kunstsammlungenakademie.at.zetcom.net/multimedia/8/multimedia-118988.small.jpg"
+ ],
+ "related": [
+  "https://collection.kunstsammlungenakademie.at.zetcom.net/de/collection/item/16629/"
+ ],
+ "source": "https://collection.kunstsammlungenakademie.at.zetcom.net/de/collection/item/17458/",
+ "fetched": "2026-12-29T04:30:08.337993+00:00",
+ "html_sha256": "7200f01e168da037b201bcba8138f3f7fcf2b5833a26ed96e7dd5c1ed0ba1aae"
+}

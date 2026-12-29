@@ -1,0 +1,29 @@
+{
+ "fields": {
+  "Titel": "Grundriss, Sakramentshaus",
+  "Datierung": "Entwurf: unbekannt",
+  "Material / Technik": "Reißfeder; Zirkel; Tinte in Schwarz; Blindrillen",
+  "Trägermaterial": "Papier",
+  "Maße": "Objektmaß: 291 x 423 mm",
+  "Inventarnummer": "HZ-16958",
+  "Gattung": "Handzeichnung",
+  "Sammlungsbereich": "Kupferstichkabinett",
+  "Beschriftung / Signatur": "Nummerierung: \"16958\" (recto, oben Mitte)",
+  "Stempel": "Sammlungsstempel Akademie Wien (Quelle: Lugt (L.1627)), (recto, Mitte)",
+  "Wasserzeichen": "nicht vorhanden",
+  "Provenienz": "Legat Franz Jäger, 1839"
+ },
+ "captions": [
+  "CC BY 4.0"
+ ],
+ "media": [
+  "https://collection.kunstsammlungenakademie.at.zetcom.net/multimedia/3/multimedia-119393.large.jpg",
+  "https://collection.kunstsammlungenakademie.at.zetcom.net/multimedia/4/multimedia-113284.small.jpg"
+ ],
+ "related": [
+  "https://collection.kunstsammlungenakademie.at.zetcom.net/de/collection/item/17603/"
+ ],
+ "source": "https://collection.kunstsammlungenakademie.at.zetcom.net/de/collection/item/16964/",
+ "fetched": "2026-12-29T04:27:36.495632+00:00",
+ "html_sha256": "d7de8b3882aa23bd947cf19e72d064ee9a862bfd54b2b48314a6ff8ca9d24768"
+}
