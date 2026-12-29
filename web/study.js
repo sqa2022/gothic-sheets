@@ -26,8 +26,8 @@ function evidence(){
 }
 function routeNow(keep=false){
  dispose();dispose=()=>{};const [route,a,b]=location.hash.slice(1).split('/');
- const here=['view','catalog','network','measure','evidence'].includes(route)?route:'essay';brand(here);
- if(here==='essay')essay();else if(here==='view')viewer(a||mem.load('last','HZ-16984r'),b);else if(here==='measure')fieldwork();else if(here==='catalog')catalogue();else if(here==='network')network(a,b);else evidence();
+ const here=['view','catalog','network','measure','evidence','transfer'].includes(route)?route:'essay';brand(here);
+ if(here==='essay')essay();else if(here==='transfer')transferStudy(a);else if(here==='view')viewer(a||mem.load('last','HZ-16984r'),b);else if(here==='measure')fieldwork();else if(here==='catalog')catalogue();else if(here==='network')network(a,b);else evidence();
  if(!keep){window.scrollTo(0,0);if(location.hash)main.focus({preventScroll:true})}
 }
 window.addEventListener('hashchange',()=>{if(location.hash!=='#main')routeNow()});routeNow()

@@ -5,6 +5,7 @@ function essay(){
  const title=t('Die vierte Raute','The fourth lozenge');setTitle(title);
  main.innerHTML=`<section class="intro"><div><div class="kicker">${t('Wiener Baurisse · Studie 01','Vienna architectural drawings · Study 01')}</div><h1>${title}</h1></div>
  <p class="sub">${t('Drei gotische Gewölbepläne teilen ein geometrisches Gerüst. An einer Stelle gehen die Lösungen auseinander. Was verändert sich, wenn man die Entwürfe übereinanderlegt?','Three Gothic vault plans share a geometric framework. At one point their designs diverge. What changes when you lay one drawing over another?')}</p></section>
+ <p class="caption" style="margin:-6px 0 19px"><a href="#transfer">${t('Neue Studie · Fünf Gruppen von Baurissen im Vergleich','New study · Comparing five groups of drawings')} →</a></p>
  <div class="hero"><div class="plate">
  <div class="spread">${group(['A','B','C','D'].map((v,i)=>[i,v]),station,'A–D','id="sites"')}
  ${group([['sites',t('Rauten','Lozenges')],['nodes',t('24 Knoten','24 nodes')],['none',t('Original','Original')]],guides,t('Messpunkte','Measurements'),'id="show"')}</div>

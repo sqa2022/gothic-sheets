@@ -5,6 +5,8 @@ Qi-An Sun · Vienna architectural drawings · December 2026 · German and Englis
 
 Drei Wiener Baurisse zeigen fast dasselbe Gewölbe. Am rechten Ende des gezeichneten Feldes ist eine Raute einmal so groß wie die übrigen, einmal um ein Viertel kleiner und einmal gar nicht als geschlossene Linie zu sehen. Wie lässt sich diese Beobachtung am Blatt überprüfen?
 
+**[What travels with a design?](https://sqa2022.github.io/gothic-sheets/#transfer)** · Compare 13 sheets in five groups. Two central circles predict four others in two Meisenheim drawings within 1% of their spacing on average. A pair of star vaults shares a watermark reference yet differs by 14% in linear size. [Two reverse drawings](https://sqa2022.github.io/gothic-sheets/#transfer/Choir) connect the lozenge group and Meisenheim through the choir of St Stephen’s. Read the [measurement protocol](protocol/transfer-notes.md) or inspect [all 12 within-group comparisons](results/transfers.csv).
+
 For a first reading without the labels, [measure twelve details](https://sqa2022.github.io/gothic-sheets/#measure) before opening the essay. The exercise shuffles the details, withholds their identities and displays no reference marks. Click left, top, right and bottom or record an open or uncertain contour. After the twelfth detail, export the observations with source pixel coordinates, order and calculated diameters. Work stays in the browser tab. The exercise uses the same four corners for rectification as the study, so the new observations concern the internal marks.
 
 Start with [the three plans](https://sqa2022.github.io/gothic-sheets/#essay), [overlay two drawings](https://sqa2022.github.io/gothic-sheets/#view/HZ-16915r/HZ-16906r), [turn a sheet over](https://sqa2022.github.io/gothic-sheets/#view/HZ-16984r) or [browse the catalogue](https://sqa2022.github.io/gothic-sheets/#catalog). The EN switch changes the interface and essay. Source inscriptions, catalogue titles and archival descriptions retain their original language.
@@ -67,6 +69,7 @@ python arms.py
 python verso.py
 python pattern.py
 python atlas.py
+python transfers.py
 python check.py
 ```
 

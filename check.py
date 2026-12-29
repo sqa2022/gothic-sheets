@@ -72,5 +72,40 @@ def main():
     print('Twelve reverse sites checked against 72 displaced windows')
     print('Six masked searches, 72 landmarks and 96 local segments OK')
 
+def check_transfers():
+    d=data('results/transfers.json')
+    assert len(d['groups'])==5 and len(d['pairs'])==12
+    assert sum(map(len,d['groups'].values()))==len(d['paper'])==13
+    assert len({v['id'] for v in d['paper']})==13
+    a,b=d['groups']['Star'].values()
+    assert (a['low'][0]>b['high'][0]) or (b['low'][0]>a['high'][0])
+    star=next(p for p in d['pairs'] if p['group']=='Star')
+    assert 1.14<star['widthRatio']<1.15 and 1.14<star['heightRatio']<1.15
+    assert .46<star['medianPct']<.48
+    for name in ('star.csv','star-colour.csv'):
+        samples=rows(name)
+        assert len(samples)==144
+        for r in samples:
+            odd=(r['id']=='HZ-16965' and r['edge']=='bottom' and r['hand']=='1')
+            present=odd==(r['route']=='bypass')
+            assert float(r['signal'])>30 if present else float(r['signal'])<2
+    assert len(d['axis'])==16 and max(r['offset'] for r in d['axis'])<=1.42
+    for r in d['models']:
+        tri=r['id'] in {'HZ-16962r','HZ-17053r'}
+        assert (r['triangular']<r['equalHeight'])==tri
+        assert (r['triangularCloser'] if tri else r['n']-r['triangularCloser'])/r['n']>.99
+    assert len(d['rings'])==32
+    for c in d['rings']:
+        missing=c['id']=='HZ-17068r' and c['station']>=7
+        assert c['score']<4 if missing else c['score']>12
+    assert len(d['choir']['angles'])==12 and max(d['choir']['angles'])<3.6
+    assert max(d['choir']['errors'])<1.7
+    paths=d['choir']['profiles']
+    assert len(paths)==11 and min(r['lower'] for r in paths[:3])>max(r['upper'] for r in paths[3:])
+    script=(root/'results/transfers.js').read_text(encoding='utf8')
+    assert json.loads(script.split('=',1)[1].rstrip(';\n'))==d
+    print('Five groups, 32 ring windows, 16 axis predictions, 288 stroke tests and choir profiles OK')
+
 if __name__=='__main__':
     main()
+    check_transfers()
