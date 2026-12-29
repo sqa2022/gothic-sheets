@@ -21,6 +21,18 @@ The [frame corners](protocol/survey.json) define a 12 × 8 grid. Diameters are m
 
 The four external sides remain distinctly visible at D on HZ 16955r, unlike the four short connectors within them. [The line search](results/line-test.csv) and [arm test](results/arms.csv) give a curator a precise target for examination in raking light. All three records mention blind ruling. A ruling, an erasure and a drawing left open are different material possibilities. A common scheme alone cannot settle site, hand, sequence or transfer technique. This exploratory study quantifies the variation. Historical priority for associating the plans would require a review of the full printed catalogue and specialist literature.
 
+### Turning the comparison over
+
+On each [reverse photograph](results/verso.json) the positions are transferred from the front using a fresh affine fit to even-grid matches above and below the motif band. Their centres are more than 114 pixels from all four station ordinates on a 768-square grid. The identical diagonal detector then reads these sites without using the interior landmarks. [All 84 readings](results/verso.csv) include the displaced controls.
+
+| Mirrored reverse | A | B | C | D | Highest of 24 controls |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| HZ 16915v | 2.41 | 2.35 | 2.17 | 1.84 | 1.23 |
+| HZ 16906v | 1.82 | 1.07 | 1.60 | 1.12 | 0.70 |
+| HZ 16955v | 3.28 | 2.53 | 2.87 | 0.49 | 1.79 |
+
+Use the controls from each photograph separately. All eleven visible positions clear the corresponding maximum. D on HZ 16955v falls below it. This is a second view of the same paper. The optional display contrast has no effect on these measurements.
+
 ## Two faces of one support
 
 The second investigation has its own [design](protocol/plan.md), [scoring rules](protocol/scoring.md), [split](protocol/split.json) and [input hashes](protocol/lock.json). These were frozen locally before evaluation. The earlier inventory inspection and the later three-plan study are separate from the held-out retrieval test.
@@ -50,6 +62,7 @@ python references.py
 python discover.py
 python vault.py
 python arms.py
+python verso.py
 python pattern.py
 python atlas.py
 python check.py

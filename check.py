@@ -65,6 +65,11 @@ def main():
     assert max(float(a['contrast']) for a in arms if at_d(a) and a['family']=='arm')<1.85
     assert min(float(a['contrast']) for a in arms if not at_d(a) and a['family']=='arm')>8.83
     assert min(float(a['contrast']) for a in arms if at_d(a) and a['family']=='rim')>8.85
+    reverse=rows('verso.csv')
+    assert len(reverse)==84
+    weak=[(a['mate'],a['station']) for a in reverse if a['control']=='False' and a['above']=='False']
+    assert weak==[('HZ-16955v','D')]
+    print('Twelve reverse sites checked against 72 displaced windows')
     print('Six masked searches, 72 landmarks and 96 local segments OK')
 
 if __name__=='__main__':

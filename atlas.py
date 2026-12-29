@@ -98,7 +98,7 @@ def compile_data():
             masked[c].append(dict(file=f,best=[[r['code'],float(r['score'])] for r in candidates[:3]]))
         s=SHEETS['sheets'][c]
         s['toPhoto']=np.linalg.inv(matrix(s['frame'])).flatten().round(10).tolist()
-    package=dict(masked=masked,arms=rows('arms.csv'),items=idx,alignment=check,piccard=json.loads((DATA/'piccard-lookup.json').read_text(encoding='utf8'))['rows'],extra=extra,stats=stats,survey=SHEETS,summary=getjson('summary.json'),
+    package=dict(verso=getjson('verso.json'),masked=masked,arms=rows('arms.csv'),items=idx,alignment=check,piccard=json.loads((DATA/'piccard-lookup.json').read_text(encoding='utf8'))['rows'],extra=extra,stats=stats,survey=SHEETS,summary=getjson('summary.json'),
                        water={z['sheet']:z['status'] for z in rows('watermarks.csv')},
                        evidence={z['a'].rstrip('r'):z for z in srows if z['kind']=='catalogue'},
                        diff=[r for r in rows('measurements.csv') if r['same']=='False'],
